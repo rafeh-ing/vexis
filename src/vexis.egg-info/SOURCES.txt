@@ -1,6 +1,0 @@
-pyproject.toml
-src/vexis/__init__.py
-src/vexis.egg-info/PKG-INFO
-src/vexis.egg-info/SOURCES.txt
-src/vexis.egg-info/dependency_links.txt
-src/vexis.egg-info/top_level.txt
