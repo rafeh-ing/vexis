@@ -2,6 +2,7 @@ data/raw/*
 data/interim/*
 data/processed/*
 models/*
+!models/.gitkeep
 !data/*/.gitkeep
 .env
 __pycache__/
