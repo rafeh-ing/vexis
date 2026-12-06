@@ -32,3 +32,9 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 ## Transparency
 - EPSS criteria were written after the EPSS results were seen.
 - KEV criteria were written after the KEV history findings were known (history starts 2025-01-27, large 2022 backlog).
+
+## Amendment 2026-12-06 (before the byte comparison is run)
+- Reason: the FIRST API returned no record (total 0) for CVE-2021-44228 on four ordinary control dates (2022-07-13, 2022-07-15, 2024-11-30, 2024-12-02), so it cannot serve as the C4 reference for EPSS. The first cross-check script's sampled pairs failed for the same reason (no API record), not because of a content difference.
+- New C4 reference for EPSS: byte equality of every local raw file with the copy held by the git archive RogoLabs/EPSS-History, which fetches from the same host. Files dated from 2026-01-30 were committed daily; older files were committed in bulk on 2026-01-30.
+- Limit: for files dated up to 2025-03-16 the reference was fetched after the March 2025 rewrite, so equality shows stability, not pre-rewrite content. Those files stay in tier B.
+- Pass: 0 byte differences among the dates present in both archives.
