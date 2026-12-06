@@ -1,0 +1,27 @@
+mirror HEAD: 3e9ea62d609114762f7e6d3d210bfb89eb8bac66 | catalogVersion: 2026.12.04
+history: 2025-01-27 22:38 -> 2026-12-04 22:21 UTC
+commits touching the JSON: 354 | parsed: 353 | corrupt: 1
+  corrupt: 15200f913f 2025-02-26 05:44:29+00:00 JSONDecodeError
+entries: first snapshot 1252, last 1814
+dateAdded edited after first publication: 4
+           cve                commit_utc        old        new
+CVE-2025-61882 2025-10-06 20:06:38+00:00 2025-10-07 2025-10-06
+CVE-2025-54253 2025-10-15 19:05:04+00:00 2025-10-16 2025-10-15
+ CVE-2010-0249 2026-05-20 19:04:19+00:00 2026-06-03 2026-05-20
+CVE-2025-62593 2026-08-17 18:40:21+00:00 2026-08-18 2026-08-17
+removal events: 4 | removed and not re-added: 3
+attribute edits between consecutive snapshots: {'knownRansomwareCampaignUse': 115, 'shortDescription': 86, 'vulnerabilityName': 51, 'notes': 46, 'product': 33, 'dueDate': 23, 'vendorProject': 17, 'requiredAction': 11, 'cwes': 5, 'forensicTriage': 5, 'dateAdded': 4}
+fields introduced after entries existed (schema drift): {'forensicTriage': 1687}
+entries added inside the history window: 565
+lag, first commit date - dateAdded (days): {0: 527, 1: 29, 4: 1, 6: 3, 7: 5} | negative (public before dateAdded): 0
+
+Current entries by dateAdded year (old = CVE year at least 2 years before listing year):
+        n  old_share
+year                
+2021  311       0.31
+2022  555       0.74
+2023  187       0.22
+2024  186       0.24
+2025  245       0.22
+2026  330       0.16
+largest single-day batches: {'2021-11-03': 287, '2022-03-03': 95, '2022-03-25': 66, '2022-06-08': 35, '2022-05-25': 34}
