@@ -38,3 +38,8 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 - New C4 reference for EPSS: byte equality of every local raw file with the copy held by the git archive RogoLabs/EPSS-History, which fetches from the same host. Files dated from 2026-01-30 were committed daily; older files were committed in bulk on 2026-01-30.
 - Limit: for files dated up to 2025-03-16 the reference was fetched after the March 2025 rewrite, so equality shows stability, not pre-rewrite content. Those files stay in tier B.
 - Pass: 0 byte differences among the dates present in both archives.
+
+## Correction 2026-12-06 (after the API date scan; the first API cross-check had already been run when this was written)
+- The FIRST API returns a record for CVE-2021-44228 on 2025-03-18, 2025-06-01, 2026-01-15, 2026-06-14, 2026-11-20 and 2026-12-04, and none on 2022-07-13, 2022-07-15, 2024-11-30 and 2024-12-02: its history starts between 2024-12-02 and 2025-03-18. The sentence above stating that the first cross-check's sampled pairs failed for lack of API records was written without the report in hand and is withdrawn; that report is evaluated on its own.
+- C4 references for EPSS, all reported, none dropped after the fact: (1) RogoLabs/EPSS-History, byte equality of every file; (2) FIRST API, value equality for the dates it serves; (3) Internet Archive captures dated before 2025-03-14, payload-digest equality for the dates captured.
+- Pass criterion unchanged: 0 differences.

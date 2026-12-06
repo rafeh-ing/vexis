@@ -1,0 +1,9 @@
+         local  in_remote  identical
+stratum                             
+A1         319        319        319
+A2         308        305        305
+B         1169       1169       1169
+
+PRESENT IN BOTH BUT DIFFERENT: none
+local files the archive does not have: ['2026-05-05', '2026-06-04', '2026-06-12']
+archive files inside our date range that we do not have: []
