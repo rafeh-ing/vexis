@@ -52,3 +52,9 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 - Wayback (host epss.cyentia.com; the empiricalsecurity.com listing was an outage page and was discarded): 14 captures dated before 2025-03-14 cover 10 distinct file dates (2022-04-27 to 2024-12-14). 13 captures, covering 9 dates, are byte-identical to the local files (SHA-1 digest). For 2023-11-28 the capture is truncated at 1,048,576 bytes (digest verified); those bytes equal the first 1,048,576 of the 1,383,581 local bytes (75.8%). The rest of that file has no pre-rewrite reference.
 - Scope: 10 dates, not 59. Tier B stays tier B; it is no longer purely assumption-based for these dates.
 - The 2022-04-27 capture was taken 2022-04-27 11:50 UTC and equals the local file: consistent with D-004 (file already existed on its own date).
+
+## Result: EPSS row, 2026-12-07 (criteria unchanged; written after all EPSS tests above were run)
+- Verdict: PARTIAL. Tier A = file dates >= 2025-03-17; tier B = earlier.
+- Tier A: C1 holds (630/630 files with Last-Modified inside the file's own UTC day; independent daily commits in RogoLabs/EPSS-History from 2026-01-30; Last-Modified is mutable server metadata). C2 holds. C3 holds (latest publication 17.97 h UTC; the d+1 00:00 rule leaves >= 6 h). C4 holds (FIRST API: 0 mismatches in 59 pairs; byte comparison with the archive: 0 differences in 624 files of strata A1 and A2).
+- Tier B: C1 fails (1169 files rewritten on 2025-03-14 and 2025-03-24). Partial evidence: 10 dates with pre-rewrite Wayback captures, 9 byte-identical and 1 verified on its first 1,048,576 bytes. C3 cannot be measured. C4: FIRST API 1 miss in 59 pairs (counted as a failure); archive equality shows stability only.
+- Not yet measured: the 3-day first-availability probe (data/raw/epss_probe/first_seen.csv).
