@@ -46,3 +46,9 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 
 ## Finding 2026-12-07 (not an amendment: criteria unchanged)
 - FIRST API cross-check, stratum B: 1 of 59 pairs had no API record (CVE-2023-2350, 2023-06-27). The API has records for this CVE on 2023-06-26 and 2023-06-28 with the same score (0.00051); the local file for 2023-06-27 holds 0.00051. This is a missing API record, not a value conflict. It is counted as a failure under the pass criterion (0 differences) and reported as such.
+
+## Finding 2026-12-07 (second part; criteria unchanged)
+- API gap is CVE-specific: on 2023-06-27 the FIRST API returns records for CVE-2021-44228 and CVE-2022-22965 but none for CVE-2023-2350. Still counted as a failure of the 59-pair test (stratum B), per the pass criterion.
+- Wayback (host epss.cyentia.com; the empiricalsecurity.com listing was an outage page and was discarded): 14 captures dated before 2025-03-14 cover 10 distinct file dates (2022-04-27 to 2024-12-14). 13 captures, covering 9 dates, are byte-identical to the local files (SHA-1 digest). For 2023-11-28 the capture is truncated at 1,048,576 bytes (digest verified); those bytes equal the first 1,048,576 of the 1,383,581 local bytes (75.8%). The rest of that file has no pre-rewrite reference.
+- Scope: 10 dates, not 59. Tier B stays tier B; it is no longer purely assumption-based for these dates.
+- The 2022-04-27 capture was taken 2022-04-27 11:50 UTC and equals the local file: consistent with D-004 (file already existed on its own date).

@@ -1,0 +1,9 @@
+try 1: http 200, 1048576 bytes, digest match: True
+local file bytes: 1383581 | capture bytes: 1048576
+first 1048576 bytes of local file identical to capture: True
+capture complete lines: 1 | local lines: 2
+capture lines equal to the first lines of local: True
+--- corrected check (all gzip members)
+gzip members: capture 2 | local 2
+capture complete lines: 157771 | local lines: 218797
+capture lines equal to the first lines of local: True
