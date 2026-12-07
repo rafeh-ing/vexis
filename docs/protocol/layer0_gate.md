@@ -58,3 +58,6 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 - Tier A: C1 holds (630/630 files with Last-Modified inside the file's own UTC day; independent daily commits in RogoLabs/EPSS-History from 2026-01-30; Last-Modified is mutable server metadata). C2 holds. C3 holds (latest publication 17.97 h UTC; the d+1 00:00 rule leaves >= 6 h). C4 holds (FIRST API: 0 mismatches in 59 pairs; byte comparison with the archive: 0 differences in 624 files of strata A1 and A2).
 - Tier B: C1 fails (1169 files rewritten on 2025-03-14 and 2025-03-24). Partial evidence: 10 dates with pre-rewrite Wayback captures, 9 byte-identical and 1 verified on its first 1,048,576 bytes. C3 cannot be measured. C4: FIRST API 1 miss in 59 pairs (counted as a failure); archive equality shows stability only.
 - Not yet measured: the 3-day first-availability probe (data/raw/epss_probe/first_seen.csv).
+
+## L0_03 sample (fixed 2026-12-07, before any NVD or CVE List query)
+- 20 CVEs drawn with seed 42 (docs/protocol/l0_03_sample.csv): KEV group from mirror HEAD 3e9ea62, non-KEV group from EPSS file 2026-12-03 minus KEV; strata by CVE-ID year (2022: 3+3, 2024: 3+4, 2025: 4+3). No selection on NVD fields. 3 dates per CVE give 60 pairs for the n = 59 leakage test (C4).
