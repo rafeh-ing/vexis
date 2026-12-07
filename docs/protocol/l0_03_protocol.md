@@ -70,3 +70,9 @@ Changes:
 - Strict result (amendment 5 rules, unchanged and official): 9 of 41 comparable pairs with a conflict, all 15 conflicting rows of type "different". The 15 rows differ by vector length: S1 temporal metrics absent in S2, or S2 "not defined" defaults (E:X/CR:X/...) absent in S1.
 - Supplementary, post-hoc: the same comparison on base metrics only (V2: 6, V3.1: 8, V4.0: 11 leading metrics). Reported next to the strict result, never replacing it.
 - Pairs available for C4 are at most 41 of 60 (18 pairs predate the first cvelistV5 commit, 1 has no comparable field), below the 59 of the gate. NVD/CVE v5 is therefore PARTIAL under either reading.
+
+## Amendment 2026-12-07 (7, C3 definition; written before any C3 value was computed)
+- Scope: CVEs whose first cvelistV5 commit has a date later than 2023-03-28 (the baseline day). Others are "not measurable" (the first commit is a floor).
+- Per (CVE, field) with field in CWE, CVSS V2, V3.1, V4.0: S1 first = date of the earliest commit whose record has a non-empty value set for the field (cna + adp pooled). S2 first = date of the earliest S2 event of that field from a non-NIST source. Lag = S2 first - S1 first, in days (signed).
+- Pass (protocol C3): |lag| <= 1 day for at least 95% of measured CVE-fields and |lag| <= 7 days for all. Fields present in only one source are counted as "single source", not as passes.
+- Coverage counts reported as they are: CVEs with no NIST event, ambiguous CPE rows. No rule change.
