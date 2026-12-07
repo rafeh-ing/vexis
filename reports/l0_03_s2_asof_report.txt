@@ -1,0 +1,15 @@
+pairs: 60 | CVEs: 20 | key rows: 288
+                               rows  known_at_t  differs_from_today  ambiguous
+field            cls                                                          
+CPE              NIST            54          46                  22         12
+CVSS V2          NIST            15          12                   6          0
+                 other source     6           6                   0          0
+CVSS V2 Metadata NIST             3           3                   0          0
+CVSS V3          other source     3           0                   3          0
+CVSS V3.1        NIST            42          36                   9          0
+                 other source    60          44                  17          0
+CVSS V4.0        other source     6           6                   0          0
+CVSS V4.0 Score  NIST             3           0                   3          0
+CWE              NIST            45          35                  10          0
+                 other source    51          41                  11          0
+CVEs with no NIST event for any field: ['CVE-2024-11153', 'CVE-2025-1091']

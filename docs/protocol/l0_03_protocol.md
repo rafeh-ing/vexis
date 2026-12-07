@@ -45,3 +45,10 @@ Changes:
 - S2 gives no state before its first event, so CNA-supplied fields are not reconstructed from S2 alone; they need S1 (only from 2023-03-28).
 - Leakage reference: today's value. For each key, the count of pairs where the as-of value differs from today's value is reported.
 - Raw responses of S1 (commit lists) and S2 are saved under data/raw/ with SHA-256 before any analysis.
+
+## Amendment 2026-12-07 (3, set semantics; written after the S1/S2 raw histories were downloaded and hashed, before any as-of value was computed)
+- The as-of state of a key (field, source) is a set of values, built by applying events in created order: Added adds newValue, Removed removes oldValue, Changed removes oldValue and adds newValue. This replaces "newValue of the latest event" of amendment 2.
+- Cut-off: T = (d+1) 00:00 UTC (D-006 clock); events with created < T are applied. Before the first event of a key the state is "not yet known". A key that never appears in S2 has no NVD value ever recorded.
+- Source = "NIST" if the event's sourceIdentifier is nvd@nist.gov or the value starts with "NIST ", else the event's sourceIdentifier. The "NIST " prefix is stripped before comparing.
+- "Today" = state after replaying all S2 events (not a separate NVD snapshot).
+- Ambiguous: Changed without oldValue, unknown action, or a CPE value with more than one operator line. Counted, not resolved.
