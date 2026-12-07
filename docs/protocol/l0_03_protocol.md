@@ -65,3 +65,8 @@ Changes:
 - Change: values are normalized to the bare token (CWE id; CVSS vector without "CVSS:x.y/" prefix, parentheses or source-name prefix). The comparison is per (pair, field), pooling all non-NIST sources on each side (S1: cna and adp containers; S2: every source except NIST). Per-source comparison is dropped because the identifiers of the two sources can't be mapped from the data.
 - An empty S2 state after events equals an empty S1 set. S1 non-empty while S2 has no event of the field before T is "S1_only expected" (S2 shows no initial state). S1 non-empty while S2 is known and different, or S2 non-empty while S1 is empty or different, is a conflict.
 - Pass criteria, scope (T >= first commit) and pair-level C4 are unchanged from amendment 4.
+
+## Amendment 2026-12-07 (6, post-hoc supplementary analysis; defined AFTER the v2 report was seen)
+- Strict result (amendment 5 rules, unchanged and official): 9 of 41 comparable pairs with a conflict, all 15 conflicting rows of type "different". The 15 rows differ by vector length: S1 temporal metrics absent in S2, or S2 "not defined" defaults (E:X/CR:X/...) absent in S1.
+- Supplementary, post-hoc: the same comparison on base metrics only (V2: 6, V3.1: 8, V4.0: 11 leading metrics). Reported next to the strict result, never replacing it.
+- Pairs available for C4 are at most 41 of 60 (18 pairs predate the first cvelistV5 commit, 1 has no comparable field), below the 59 of the gate. NVD/CVE v5 is therefore PARTIAL under either reading.
