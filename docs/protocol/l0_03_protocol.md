@@ -37,3 +37,11 @@ Changes:
 - NVD/CVE v5 is GO only if C4 holds for all fields on at least 59 pairs. Otherwise it is PARTIAL, stated per field and period.
 - The S2 replay method (how the as-of value is derived) is fixed in a second dated amendment, after the CVSS/CWE/CPE detail format is seen on CVE-2021-44228 and before the sample is queried.
 - The sample is unchanged.
+
+## Amendment 2026-12-07 (2, replay rule; format observed on CVE-2021-44228 only, before any sample query)
+- Key = (field type, source). Source = "NIST" if newValue/oldValue starts with "NIST " (NVD analysis), otherwise the event's sourceIdentifier. Fields: CWE, CVSS V2, CVSS V3.x, CPE Configuration.
+- As-of value at t for a key = newValue of the latest event with created <= t (created read as UTC); action Removed gives "none"; before the first event of the key the value is "not yet known".
+- Events sharing one created timestamp for one key are applied together. A CPE Configuration event with more than one node, or a Changed action without oldValue, is flagged "ambiguous" and counted, not resolved by guessing.
+- S2 gives no state before its first event, so CNA-supplied fields are not reconstructed from S2 alone; they need S1 (only from 2023-03-28).
+- Leakage reference: today's value. For each key, the count of pairs where the as-of value differs from today's value is reported.
+- Raw responses of S1 (commit lists) and S2 are saved under data/raw/ with SHA-256 before any analysis.
