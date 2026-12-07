@@ -25,3 +25,15 @@ CVSS (vector and base score, per metric version present), CWE list, CPE configur
 
 ## Not done
 No CVE is replaced after the data is seen. CVEs that are rejected or missing stay in the table as gaps.
+
+## Amendment 2026-12-07 (before any field history of the 20 sample CVEs was read)
+Basis: format checks on CVE-2021-44228 and CVE-2022-22965 (not in the sample).
+- S1 for CVE-2022-22965 has 10 commits; the oldest is 2023-03-28 and holds only a CNA container. S1 gives no as-of state before 2023-03-28, and that commit is a floor, not a publication time.
+- S2 shows no creation event; oldValue is present in 101 of 237 details. S2 `created` has no time zone and is treated as UTC (unverified).
+- NVD-analysis fields exist only in S2.
+Changes:
+- C4 (S1 vs S2) applies only to pairs with t >= 2023-03-28 and to fields present in both sources. The number of such pairs is reported (at most 42 of 60; the 18 pairs of the six 2022 CVEs are excluded).
+- Pairs and fields without a second source get C1 only. They are reported as "single source", not as passed C4.
+- NVD/CVE v5 is GO only if C4 holds for all fields on at least 59 pairs. Otherwise it is PARTIAL, stated per field and period.
+- The S2 replay method (how the as-of value is derived) is fixed in a second dated amendment, after the CVSS/CWE/CPE detail format is seen on CVE-2021-44228 and before the sample is queried.
+- The sample is unchanged.
