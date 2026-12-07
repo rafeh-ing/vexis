@@ -22,3 +22,10 @@ The 20 CVEs of docs/protocol/l0_03_sample.csv (no new draw).
 
 ## Not done
 No CVE is replaced after the data is seen. Absences stay in the table as gaps.
+
+## Amendment 2026-12-07 (1, before any PoC history was read)
+- Clone HEADs: exploitdb d0360a4a8b5a47efdca20895c72327527e45d95e (3786 commits), metasploit a7c9aaf27e4b85605eacf46c78a4c52980f204e6 (84063), nuclei 758c2842a3993b79275f286915fcf0b0ef40059c (78371). Blobless clones.
+- CVE-to-file mapping is read at HEAD only to locate files: X1 from files_exploits.csv (column codes), X2 from db/modules_metadata_base.json (references), X3 by file name CVE-ID.yaml. First-known = committer date of the earliest commit adding that path (git log --follow --diff-filter=A). With several files per CVE, the earliest.
+- X3 (nuclei) has no own date field: C3 is not measurable for X3; presence and first-commit date are reported.
+- Bulk import = the first commit adds more than 500 files; reported as floor, not as pass.
+- A CVE absent at HEAD may have been removed from the source; this is a coverage limit, reported as such.
