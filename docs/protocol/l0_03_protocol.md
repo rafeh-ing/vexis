@@ -59,3 +59,9 @@ Changes:
 - S2 side: non-NIST keys (same field, source = orgId) from the S2 replay (amendment 3).
 - Classes per (pair, key): equal; S1_only (expected: S2 has no initial state); S2_only (conflict); different (conflict); both unknown. NIST keys have no S1 counterpart and are not compared.
 - C4 per pair: passes if it has no conflict. A pair with no comparable key is "no second source", not a pass. Conflicts are listed with commit date and S2 event time, not resolved.
+
+## Amendment 2026-12-07 (5, correction of the S1 vs S2 comparison; written AFTER the first comparison output (commit 1780687) was seen)
+- The first comparison (amendment 4) is invalid, not a result: it keyed S2 by sourceIdentifier (email or UUID) against S1 by orgId, left source-name prefixes in the S2 values (e.g. "VulDB ", "Cisco Systems, Inc. ", "CISA-ADP "), and classed an empty S2 state as a conflict. Its report stays in the repository as a failed first run.
+- Change: values are normalized to the bare token (CWE id; CVSS vector without "CVSS:x.y/" prefix, parentheses or source-name prefix). The comparison is per (pair, field), pooling all non-NIST sources on each side (S1: cna and adp containers; S2: every source except NIST). Per-source comparison is dropped because the identifiers of the two sources can't be mapped from the data.
+- An empty S2 state after events equals an empty S1 set. S1 non-empty while S2 has no event of the field before T is "S1_only expected" (S2 shows no initial state). S1 non-empty while S2 is known and different, or S2 non-empty while S1 is empty or different, is a conflict.
+- Pass criteria, scope (T >= first commit) and pair-level C4 are unchanged from amendment 4.
