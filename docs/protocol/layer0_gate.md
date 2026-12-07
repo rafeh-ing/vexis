@@ -61,3 +61,11 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 
 ## L0_03 sample (fixed 2026-12-07, before any NVD or CVE List query)
 - 20 CVEs drawn with seed 42 (docs/protocol/l0_03_sample.csv): KEV group from mirror HEAD 3e9ea62, non-KEV group from EPSS file 2026-12-03 minus KEV; strata by CVE-ID year (2022: 3+3, 2024: 3+4, 2025: 4+3). No selection on NVD fields. 3 dates per CVE give 60 pairs for the n = 59 leakage test (C4).
+
+## Result: NVD / CVE v5 row, 2026-12-07 (criteria unchanged; amendments in docs/protocol/l0_03_protocol.md, several written after data was read)
+- Verdict: PARTIAL.
+- C1: holds for all tested values (S1 commit time or S2 event time). S1 exists only from 2023-03-28; before that only S2 (NVD-analysis fields: S2 only).
+- C2: not measured at scale (20 CVEs). 2 CVEs have no NIST event; 12 CPE rows ambiguous (4 CVEs).
+- C3: 31 of 31 measured non-NIST CVE-fields within 1 day (max 0.58 day). Only CVEs first committed after 2023-03-28 are measurable (14 of 20).
+- C4: at most 41 of 60 pairs comparable (18 pairs predate S1), below the required 59. Strict: 9 of 41 pairs with a conflict, all vector-length differences; post-hoc base metrics: 0 conflicts. NVD-only fields have no second source.
+- Leakage: the as-of value differs from today's value for CPE (22/46), NIST CWE (10/35), NIST CVSS V3.1 (9/36), CNA CVSS V3.1 (17/44): today's NVD snapshot must not be used for past dates.
