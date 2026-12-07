@@ -43,3 +43,6 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 - The FIRST API returns a record for CVE-2021-44228 on 2025-03-18, 2025-06-01, 2026-01-15, 2026-06-14, 2026-11-20 and 2026-12-04, and none on 2022-07-13, 2022-07-15, 2024-11-30 and 2024-12-02: its history starts between 2024-12-02 and 2025-03-18. The sentence above stating that the first cross-check's sampled pairs failed for lack of API records was written without the report in hand and is withdrawn; that report is evaluated on its own.
 - C4 references for EPSS, all reported, none dropped after the fact: (1) RogoLabs/EPSS-History, byte equality of every file; (2) FIRST API, value equality for the dates it serves; (3) Internet Archive captures dated before 2025-03-14, payload-digest equality for the dates captured.
 - Pass criterion unchanged: 0 differences.
+
+## Finding 2026-12-07 (not an amendment: criteria unchanged)
+- FIRST API cross-check, stratum B: 1 of 59 pairs had no API record (CVE-2023-2350, 2023-06-27). The API has records for this CVE on 2023-06-26 and 2023-06-28 with the same score (0.00051); the local file for 2023-06-27 holds 0.00051. This is a missing API record, not a value conflict. It is counted as a failure under the pass criterion (0 differences) and reported as such.

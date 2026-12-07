@@ -1,0 +1,8 @@
+                             n  mismatches
+stratum                                   
+A_2025-03-17_on             59           0
+B_2022-01-01_to_2025-03-16  59           1
+
+mismatches / days without API record:
+                   stratum        day           cve   local  api  match
+B_2022-01-01_to_2025-03-16 2023-06-27 CVE-2023-2350 0.00051  NaN  False
