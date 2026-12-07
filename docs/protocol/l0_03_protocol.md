@@ -52,3 +52,10 @@ Changes:
 - Source = "NIST" if the event's sourceIdentifier is nvd@nist.gov or the value starts with "NIST ", else the event's sourceIdentifier. The "NIST " prefix is stripped before comparing.
 - "Today" = state after replaying all S2 events (not a separate NVD snapshot).
 - Ambiguous: Changed without oldValue, unknown action, or a CPE value with more than one operator line. Counted, not resolved.
+
+## Amendment 2026-12-07 (4, S1 vs S2 comparison; written before any S1 record was read)
+- Scope: pairs with T = (d+1) 00:00 UTC >= date of the first cvelistV5 commit of that CVE; others are "S1 not available".
+- S1 state at T = record at the latest commit with commit date < T. Sources are containers keyed by providerMetadata.orgId (cna and adp). Fields compared: CWE (cweId set) and CVSS vectors (prefix "CVSS:x.y/" stripped); version mapping 2.0 -> "CVSS V2", 3.1 -> "CVSS V3.1", 4.0 -> "CVSS V4.0", 3.0 -> "CVSS V3". Other types are not compared.
+- S2 side: non-NIST keys (same field, source = orgId) from the S2 replay (amendment 3).
+- Classes per (pair, key): equal; S1_only (expected: S2 has no initial state); S2_only (conflict); different (conflict); both unknown. NIST keys have no S1 counterpart and are not compared.
+- C4 per pair: passes if it has no conflict. A pair with no comparable key is "no second source", not a pass. Conflicts are listed with commit date and S2 event time, not resolved.
