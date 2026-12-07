@@ -1,0 +1,14 @@
+type                           known at t, changed since  not yet known at t, present today  same
+field            cls                                                                             
+CPE              NIST                                 11                                  6    25
+CVSS V2          NIST                                  3                                  3     9
+                 other source                          0                                  0     6
+CVSS V2 Metadata NIST                                  0                                  0     3
+CVSS V3          other source                          0                                  0     3
+CVSS V3.1        NIST                                  3                                  6    33
+                 other source                          1                                 16    43
+CVSS V4.0        other source                          0                                  0     6
+CVSS V4.0 Score  NIST                                  0                                  3     0
+CWE              NIST                                  0                                 10    35
+                 other source                          1                                 10    40
+rows (non-ambiguous): 276
