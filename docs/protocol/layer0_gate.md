@@ -89,3 +89,7 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 
 ## Addendum 2026-12-09 (EPSS row: first-availability probe)
 - The 3-day probe (data/raw/epss_probe/probe.sh, started 2026-12-06) logged no row: first_seen.csv holds only its header and the process was no longer running on 2026-12-09. Cause unknown. The probe is not used as evidence. EPSS C3 rests on the HEAD-request Last-Modified times (630 files from 2025-03-17, max 17.97 h UTC), unchanged.
+
+## Amendment 2026-12-09 (outcome label, written before the L0_05 matrix)
+- New outcome NOT ASSESSED: a criterion could not be tested because the sample or the source history is too small (not a failure, not a pass). A signal with any NOT ASSESSED criterion cannot be GO. It is excluded from the first version of I2 unless a larger test, with its sample and protocol committed first, reaches GO or PARTIAL.
+- GO, PARTIAL and NO-GO keep their definitions above. The matrix lists the reason per signal.
