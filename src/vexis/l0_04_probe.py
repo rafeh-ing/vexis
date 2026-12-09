@@ -12,7 +12,7 @@ def git(repo, *a):
     return r.stdout
 
 def first_add(repo, path):
-    lines = [l for l in git(repo, "log", "--follow", "--diff-filter=A", "--format=%H %cI", "--", path).splitlines() if l.strip()]
+    lines = [l for l in git(repo, "log", "--diff-filter=A", "--format=%H %cI", "--", path).splitlines() if l.strip()]
     if not lines: return None, None
     sha, iso = lines[-1].split()
     return sha, pd.Timestamp(iso).tz_convert("UTC")

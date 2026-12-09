@@ -34,3 +34,8 @@ No CVE is replaced after the data is seen. Absences stay in the table as gaps.
 - Metasploit disclosure_date is the vulnerability disclosure date, not a module publication date. The lag commit date minus disclosure_date is therefore not a timestamp-quality measure for X2 and is reported only as information. C3 is measurable for X1 only (1 item in this sample).
 - The "commit before KEV" count is per CVE-source row (7 rows, 6 CVEs), not per CVE.
 - With 6 of 20 CVEs present (0 of 10 non-KEV), the sample cannot reach the 59 pairs of C4. No CVE is added or replaced.
+
+## Amendment 2026-12-07 (3, written AFTER inspecting CVE-2022-0995)
+- Defect found: git log --follow attributed the history of cve_2021_3493_overlayfs.rb to modules/exploits/linux/local/cve_2022_0995_watch_queue.rb (rename detection), giving a first commit of 2021-12-01 that belongs to another CVE's module. The "before KEV" flag of that row is invalid.
+- Change: first-known = committer date of the earliest commit that adds the exact path (git log --diff-filter=A, no --follow). For a file renamed later this is the rename date: an upper bound, never earlier than the true first appearance.
+- Probe rerun after this change. The first run (commit 771be60) stays in the repository as a run with a defect.

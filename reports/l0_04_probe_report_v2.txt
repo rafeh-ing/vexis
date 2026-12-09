@@ -1,0 +1,15 @@
+               present  with_commit  bulk
+source                                   
+X1 exploitdb         1            1     0
+X2 metasploit        2            2     0
+X3 nuclei            4            4     0
+CVEs with at least one source: 6 of 20 | by group: {'KEV': 6, 'non-KEV': 0}
+C3 measurable items: 3 | |lag|<=1d: 1 | max |lag|: 23.8
+           cve        source              first_commit   own_date  lag_days  bulk
+ CVE-2022-0995 X2 metasploit 2022-04-06T18:35:14+00:00 2022-03-14      23.8 False
+CVE-2025-26633  X1 exploitdb 2026-04-09T00:16:59+00:00 2026-04-08       1.0 False
+CVE-2025-58360 X2 metasploit 2025-12-12T15:11:15+00:00 2025-11-25      17.6 False
+KEV CVEs with a commit date:  7 | commit before KEV dateAdded: 2
+Empty DataFrame
+Columns: [cve, source, first_commit, sha]
+Index: []

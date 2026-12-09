@@ -3,7 +3,7 @@ CVE-2022-22587,KEV,X1 exploitdb,False,0,,,,,,,
 CVE-2022-22587,KEV,X2 metasploit,False,0,,,,,,,
 CVE-2022-22587,KEV,X3 nuclei,False,0,,,,,,,
 CVE-2022-0995,KEV,X1 exploitdb,False,0,,,,,,,
-CVE-2022-0995,KEV,X2 metasploit,True,1,2021-12-01T20:54:47+00:00,False,2022-03-14,-102.1,True,bf1b3b377c,modules/exploits/linux/local/cve_2022_0995_watch_queue.rb
+CVE-2022-0995,KEV,X2 metasploit,True,1,2022-04-06T18:35:14+00:00,False,2022-03-14,23.8,True,db89fc5e7a,modules/exploits/linux/local/cve_2022_0995_watch_queue.rb
 CVE-2022-0995,KEV,X3 nuclei,False,0,,,,,,,
 CVE-2022-27924,KEV,X1 exploitdb,False,0,,,,,,,
 CVE-2022-27924,KEV,X2 metasploit,False,0,,,,,,,
