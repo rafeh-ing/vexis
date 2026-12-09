@@ -83,3 +83,6 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 - C4: not testable (6 CVEs present against 59 pairs needed). Not a failure, not a pass.
 - First-commit dates are upper bounds on public availability (e.g. nuclei templates for CVE-2022-27924 and CVE-2024-57726 were added in 2025-2026).
 - "Commit before KEV" count is not reported until the rows are listed.
+
+## Addendum 2026-12-09 (PoC row: "commit before KEV")
+- Rows listed (reports/tables/L0_04_probe.csv joined with mirror HEAD 3e9ea62): 2 of 7 CVE-source rows (2 of 6 CVEs) have a first commit before the KEV dateAdded: CVE-2022-0995 (Metasploit 2022-04-06, KEV 2026-08-26, catch-up listing) and CVE-2025-58360 (nuclei 2025-11-27, KEV 2025-12-11, 14 days). The other 5 rows are on the same day or later. Descriptive only, not a lead-time estimate (20 CVEs, 6 present).
