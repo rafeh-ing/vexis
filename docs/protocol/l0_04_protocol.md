@@ -29,3 +29,8 @@ No CVE is replaced after the data is seen. Absences stay in the table as gaps.
 - X3 (nuclei) has no own date field: C3 is not measurable for X3; presence and first-commit date are reported.
 - Bulk import = the first commit adds more than 500 files; reported as floor, not as pass.
 - A CVE absent at HEAD may have been removed from the source; this is a coverage limit, reported as such.
+
+## Amendment 2026-12-07 (2, written AFTER the first probe output was seen)
+- Metasploit disclosure_date is the vulnerability disclosure date, not a module publication date. The lag commit date minus disclosure_date is therefore not a timestamp-quality measure for X2 and is reported only as information. C3 is measurable for X1 only (1 item in this sample).
+- The "commit before KEV" count is per CVE-source row (7 rows, 6 CVEs), not per CVE.
+- With 6 of 20 CVEs present (0 of 10 non-KEV), the sample cannot reach the 59 pairs of C4. No CVE is added or replaced.
