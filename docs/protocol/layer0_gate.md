@@ -74,3 +74,12 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 - The leakage counts in the row committed in f8ac146 (CPE 22/46, NIST CWE 10/35, NIST CVSS V3.1 9/36, CNA CVSS V3.1 17/44) were wrong: the "differs" column also counted rows where the field was not yet known at t, and the count was put over the "known" denominator. The statement that every main field differs is withdrawn.
 - Correct counts (reports/l0_03_leak_types.txt, 276 non-ambiguous rows). Known at t and changed since: CPE NIST 11/36, CVSS V2 NIST 3/12, CVSS V3.1 NIST 3/36, CVSS V3.1 other 1/44, CWE other 1/41, CWE NIST 0/35 (19 rows in total). Not yet known at t but present today: 54 rows. For non-NIST sources (26 of them) this is largely an S2 artefact (S2 has no initial state) and is not counted as leakage.
 - The protocol's leakage check (as-of differs from today for at least one CVE-field) is met under both readings. Verdict unchanged: PARTIAL (C4 at most 41 pairs against 59).
+
+## Result: PoC dates row, 2026-12-07 (criteria unchanged; protocol and amendments 1-3 in docs/protocol/l0_04_protocol.md, amendments 2-3 written after data was read)
+- Verdict: PARTIAL, provisional. Only C1 is met. C2, C3 and C4 are not reached on this sample.
+- C1: holds for all 7 present rows (committer date of the commit that adds the exact path; no author-controlled field used as a timestamp). Metasploit first run (771be60) had a --follow defect, corrected in 401c837.
+- C2: 6 of 20 CVEs have at least one source (KEV 6 of 10, non-KEV 0 of 10). Entries removed from a source before HEAD are invisible.
+- C3: measurable for Exploit-DB only (1 item, lag 1.0 day); Metasploit disclosure_date and nuclei have no publication date to compare with. The 95% criterion cannot be assessed.
+- C4: not testable (6 CVEs present against 59 pairs needed). Not a failure, not a pass.
+- First-commit dates are upper bounds on public availability (e.g. nuclei templates for CVE-2022-27924 and CVE-2024-57726 were added in 2025-2026).
+- "Commit before KEV" count is not reported until the rows are listed.
