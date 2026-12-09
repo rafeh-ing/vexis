@@ -86,3 +86,6 @@ Fixed on 2026-12-06, before notebooks L0_02 to L0_05 are run. Criteria follow fr
 
 ## Addendum 2026-12-09 (PoC row: "commit before KEV")
 - Rows listed (reports/tables/L0_04_probe.csv joined with mirror HEAD 3e9ea62): 2 of 7 CVE-source rows (2 of 6 CVEs) have a first commit before the KEV dateAdded: CVE-2022-0995 (Metasploit 2022-04-06, KEV 2026-08-26, catch-up listing) and CVE-2025-58360 (nuclei 2025-11-27, KEV 2025-12-11, 14 days). The other 5 rows are on the same day or later. Descriptive only, not a lead-time estimate (20 CVEs, 6 present).
+
+## Addendum 2026-12-09 (EPSS row: first-availability probe)
+- The 3-day probe (data/raw/epss_probe/probe.sh, started 2026-12-06) logged no row: first_seen.csv holds only its header and the process was no longer running on 2026-12-09. Cause unknown. The probe is not used as evidence. EPSS C3 rests on the HEAD-request Last-Modified times (630 files from 2025-03-17, max 17.97 h UTC), unchanged.
