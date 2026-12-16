@@ -24,7 +24,7 @@ def load(c):
             v = new if new is not None else old
             nist = ch.get("sourceIdentifier") == "nvd@nist.gov" or str(v).startswith("NIST ")
             src = "NIST" if nist else ch.get("sourceIdentifier")
-            strip = lambda s: None if s is None else re.sub(r"^NIST ", "", s)
+            strip = lambda s: None if s is None else re.sub(r"^NIST ", "", s.replace("\r", ""))
             old, new = strip(old), strip(new)
             amb = (d["action"] == "Changed" and old is None) or d["action"] not in ("Added", "Removed", "Changed")
             if f == "CPE":
