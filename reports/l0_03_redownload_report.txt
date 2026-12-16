@@ -1,0 +1,31 @@
+CVE-2022-22587
+CVE-2022-0995
+CVE-2022-27924
+CVE-2022-26954
+CVE-2022-26077
+CVE-2022-22850
+CVE-2024-21287
+CVE-2024-57726
+CVE-2024-20481
+CVE-2024-4877
+CVE-2024-11153
+CVE-2024-11026
+CVE-2024-20710
+CVE-2025-25181
+CVE-2025-26633
+CVE-2025-48633
+CVE-2025-58360
+retry 1 HTTPError 524 Server Error: <none> for url: https://services.nvd.nist.gov/rest/json/cvehis
+retry 1 RequestException HTTP 502
+retry 1 ConnectionError HTTPSConnectionPool(host='services.nvd.nist.gov', port=443): Max retries exceede
+retry 1 HTTPError 524 Server Error: <none> for url: https://services.nvd.nist.gov/rest/json/cvehis
+retry 1 RequestException HTTP 502
+CVE-2025-1091
+CVE-2025-6478
+CVE-2025-26994
+                 files  identical  more_items
+source                                       
+cvelist_commits     20         20           0
+nvd_cvehistory      20         19           0
+        source            cve  items_old  items_new  same_hash
+nvd_cvehistory CVE-2025-58360         10         10      False
