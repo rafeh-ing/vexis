@@ -3113,41 +3113,44 @@ OR
 CVE-2025-48633,2026-03-08,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
 CVE-2025-48633,2026-03-08,CVSS V3.1,NIST,True,1.0,1,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
 CVE-2025-48633,2026-03-08,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2025-58360,2025-12-02,CPE,NIST,True,1.0,3,True,False,"
+CVE-2025-58360,2025-12-02,CPE,NIST,True,1.0,2,True,False,"
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2","
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2|OR
-     *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (excluding) 2.25.6|OR
      *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 from (excluding) 2.26.2"
 CVE-2025-58360,2025-12-02,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2025-12-02,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
 CVE-2025-58360,2025-12-02,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
+CVE-2025-58360,2025-12-02,CWE,psirt@nvidia.com,False,,1,True,False,,CWE-78
 CVE-2025-58360,2025-12-02,CWE,security-advisories@github.com,True,1.0,1,False,False,CWE-611,CWE-611
-CVE-2025-58360,2025-12-25,CPE,NIST,True,1.0,3,True,False,"
+CVE-2025-58360,2025-12-25,CPE,NIST,True,1.0,2,True,False,"
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2","
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2|OR
-     *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (excluding) 2.25.6|OR
      *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 from (excluding) 2.26.2"
 CVE-2025-58360,2025-12-25,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2025-12-25,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
 CVE-2025-58360,2025-12-25,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
+CVE-2025-58360,2025-12-25,CWE,psirt@nvidia.com,False,,1,True,False,,CWE-78
 CVE-2025-58360,2025-12-25,CWE,security-advisories@github.com,True,1.0,1,False,False,CWE-611,CWE-611
-CVE-2025-58360,2026-02-23,CPE,NIST,True,1.0,3,True,False,"
+CVE-2025-58360,2026-02-23,CPE,NIST,True,1.0,2,True,False,"
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2","
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2|OR
-     *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (excluding) 2.25.6|OR
      *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 from (excluding) 2.26.2"
 CVE-2025-58360,2026-02-23,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2026-02-23,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
 CVE-2025-58360,2026-02-23,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
+CVE-2025-58360,2026-02-23,CWE,psirt@nvidia.com,False,,1,True,False,,CWE-78
 CVE-2025-58360,2026-02-23,CWE,security-advisories@github.com,True,1.0,1,False,False,CWE-611,CWE-611
 CVE-2025-6478,2025-06-29,CPE,NIST,True,1.0,1,False,False,"OR
           *cpe:2.3:a:codeastro:expense_management_system:1.0:*:*:*:*:*:*:*","OR
