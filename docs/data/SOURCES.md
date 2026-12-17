@@ -1,22 +1,22 @@
 # Data sources (Layer 0)
 
-Rule: a licence or limit is filled only from the source's own page or from an observed response; otherwise "to confirm". Access date for every filled cell: see column "Checked on".
+Rule: a cell is filled only from the source's own page, or from an observed response. "READ" means not yet read. Access date for all filled cells: 2026-12-17.
 
-| Source | Used for | URL | Licence / ToS | Rate limits | Checked on | Status |
-|---|---|---|---|---|---|---|
-| EPSS | exploitation probability history (daily files) | https://epss.empiricalsecurity.com/ | free, attribution requested (to confirm on FIRST's page) | none documented found; downloader pauses 0.5 s | | licence to confirm |
-| FIRST EPSS API | cross-check of scores | https://api.first.org/data/v1/epss | to confirm | none hit in 120 calls | 2026-12-06 | licence to confirm |
-| CISA KEV (official feed) | exploitation events and dates | https://www.cisa.gov/known-exploited-vulnerabilities-catalog | to confirm on CISA's page | none hit (1 download) | 2026-12-06 | licence to confirm |
-| cisagov/kev-data (mirror, git history) | KEV as-of replay | https://github.com/cisagov/kev-data | CC0 1.0 (LICENSE file of the repository) | GitHub clone | 2026-12-06 | licence to re-check at repo |
-| NVD change history API | CVSS, CWE, CPE events | https://services.nvd.nist.gov/rest/json/cvehistory/2.0 | to confirm (NVD terms of use) | 5 requests / 30 s without key, 50 with key (to confirm on NVD docs); key used | 2026-12-07 | limits to confirm |
-| CVE Services API | datePublished of the sample | https://cveawg.mitre.org/api/cve/ | to confirm | none hit (20 calls, 1 s pause) | 2026-12-07 | licence to confirm |
-| CVE List v5 (git) | CNA/ADP record history (from 2023-03-28 for the tested record) | https://github.com/CVEProject/cvelistV5 | to confirm (repository LICENSE) | GitHub API 60/h without token, 5000/h with token (observed: limit 5000) | 2026-12-07 | licence to confirm |
-| RogoLabs/EPSS-History | independent copy of EPSS files | https://github.com/RogoLabs/EPSS-History | to confirm (repository LICENSE) | GitHub clone | 2026-12-06 | licence to confirm |
-| Internet Archive CDX | pre-rewrite captures of EPSS files | https://web.archive.org/cdx/search/cdx | to confirm | 504 and outage pages seen on 2026-12-07 | 2026-12-07 | limits to confirm |
-| Exploit-DB (git) | exploit first-commit dates | https://gitlab.com/exploit-database/exploitdb | to confirm (repository LICENSE) | git clone | 2026-12-07 | licence to confirm |
-| Metasploit Framework (git) | module first-commit dates | https://github.com/rapid7/metasploit-framework | to confirm (repository LICENSE) | git clone | 2026-12-07 | licence to confirm |
-| nuclei-templates (git) | template first-commit dates | https://github.com/projectdiscovery/nuclei-templates | to confirm (repository LICENSE) | git clone | 2026-12-07 | licence to confirm |
-| OSV | package advisories | https://osv.dev | not used in Layer 0 | | | not used |
+| Source | Used for | Licence / ToS | Rate limits | Status |
+|---|---|---|---|---|
+| EPSS daily files (https://epss.empiricalsecurity.com/) | score history | FIRST EPSS Usage Agreement: free to the public, attribution requested ("See EPSS at https://www.first.org/epss"). Text read via ScanCode LicenseDB; homepage https://www.first.org/epss/#Usage-Agreement not read | none stated; downloader pauses 0.5 s | licence text via secondary copy |
+| FIRST EPSS API (https://api.first.org/data/v1/epss) | cross-check | READ (terms) | 1000 requests per minute for public endpoints, HTTP 429 beyond (api.first.org); endpoint marked BETA; `date` parameter documented since 2021-04-14 | limits confirmed |
+| CISA KEV feed | events, dates | CC0, identical to https://www.cisa.gov/sites/default/files/licenses/kev/license.txt (per kev-data README); CISA page itself not read | none stated; one download | licence per mirror README |
+| cisagov/kev-data | KEV history | CC0 1.0 (LICENSE file read 2026-12-17 and README); third-party links keep their own licences; CISA logo and DHS seal may not be used | GitHub clone | confirmed |
+| NVD API 2.0 and change history (https://nvd.nist.gov/developers/start-here) | CVSS, CWE, CPE events | NVD Terms of Use, accepted when requesting a key (text READ) | 5 requests per rolling 30 s without key, 50 with key; sleep several seconds between requests recommended | limits confirmed |
+| CVE Services API | datePublished | CVE Program Terms of Use (https://www.cve.org/Legal/TermsOfUse): perpetual, worldwide, non-exclusive, no-charge, royalty-free licence; reproduce the copyright notice and licence in copies. Text via SPDX cve-tou | none stated found | licence via SPDX copy |
+| CVE List v5 (https://github.com/CVEProject/cvelistV5) | CNA/ADP history | use per CVE Program Terms of Use (repository README). Note in README: dates of pre-2023 records corrected 2024-09-17; date normalization 2026-02-16 to 2026-02-28 | GitHub API 5000/h with token (observed); raw.githubusercontent.com returned HTTP 429 on 2026-12-16 | licence confirmed; date corrections noted |
+| Internet Archive CDX | pre-rewrite captures | https://archive.org/about/terms.php (text READ) | no hard rate limit, "be respectful" (quoted by third parties); 504 and outage pages observed 2026-12-07 | terms READ |
+| Exploit-DB git | PoC dates | GNU GPL v2 (LICENSE file, header read 2026-12-17). Layer 0 stores only commit dates and file paths, no exploit code | git clone | confirmed |
+| Metasploit git | PoC dates | Rapid7 copyright, BSD-style redistribution conditions (LICENSE file, first lines read 2026-12-17; exact clause count not read) | git clone | confirmed (type), full text not read |
+| nuclei-templates git | PoC dates | MIT, Copyright 2025 ProjectDiscovery (LICENSE file, read 2026-12-17) | git clone | confirmed |
+| RogoLabs/EPSS-History | independent EPSS copy | READ (LICENSE) | git clone | READ |
+| OSV | not used in Layer 0 | n/a | n/a | not used |
 
-## FIRST EPSS model versions (to cite from FIRST's own page)
-v2 2022-02-04, v3 2023-03-07, v4 2025-03-17, v5 2026-06-15 are observed in the file headers (D-003, Entry 004). Public release dates from FIRST's release notes: to confirm, with URL and access date.
+## EPSS model start dates
+Observed in the file headers (D-003): v2 2022-02-04, v3 2023-03-07, v4 2025-03-17, v5 2026-06-15; v1 has no header. Three secondary sources quoting FIRST's data page give the same dates and v1 as 2021-04-14. FIRST's data page itself (https://www.first.org/epss/data) was not read.
