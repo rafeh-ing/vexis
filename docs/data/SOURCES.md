@@ -15,7 +15,7 @@ Rule: a cell is filled only from the source's own page, or from an observed resp
 | Exploit-DB git | PoC dates | GNU GPL v2 (LICENSE file, header read 2026-12-17). Layer 0 stores only commit dates and file paths, no exploit code | git clone | confirmed |
 | Metasploit git | PoC dates | Rapid7 copyright, BSD-style redistribution conditions (LICENSE file, first lines read 2026-12-17; exact clause count not read) | git clone | confirmed (type), full text not read |
 | nuclei-templates git | PoC dates | MIT, Copyright 2025 ProjectDiscovery (LICENSE file, read 2026-12-17) | git clone | confirmed |
-| RogoLabs/EPSS-History | independent EPSS copy | READ (LICENSE) | git clone | READ |
+| RogoLabs/EPSS-History | independent EPSS copy | Apache-2.0 (GitHub sidebar and LICENSE file, read by the author 2026-12-18). README: the EPSS data itself stays under FIRST's terms of use; the repository licence does not replace them | git clone | confirmed |
 | OSV | not used in Layer 0 | n/a | n/a | not used |
 
 ## EPSS model start dates
