@@ -1,0 +1,43 @@
+cve,obs_date,classifications,has_conflict,has_comparable_data
+CVE-2024-11026,2024-11-15,"['S1_only expected', 'different', 'equal']",True,True
+CVE-2024-11026,2024-12-08,"['S1_only expected', 'different', 'equal']",True,True
+CVE-2024-11026,2025-02-06,"['S1_only expected', 'different', 'equal']",True,True
+CVE-2024-11153,2025-03-12,"['both empty', 'equal']",False,True
+CVE-2024-11153,2025-04-04,"['both empty', 'equal']",False,True
+CVE-2024-11153,2025-06-03,"['both empty', 'equal']",False,True
+CVE-2024-20481,2024-10-30,"['both empty', 'equal']",False,True
+CVE-2024-20481,2024-11-22,"['both empty', 'equal']",False,True
+CVE-2024-20481,2025-01-21,"['both empty', 'equal']",False,True
+CVE-2024-20710,2024-01-17,"['both empty', 'equal']",False,True
+CVE-2024-20710,2024-02-09,"['both empty', 'equal']",False,True
+CVE-2024-20710,2024-04-09,"['both empty', 'equal']",False,True
+CVE-2024-21287,2024-11-25,"['both empty', 'equal']",False,True
+CVE-2024-21287,2024-12-18,"['both empty', 'equal']",False,True
+CVE-2024-21287,2025-02-16,"['both empty', 'equal']",False,True
+CVE-2024-4877,2025-04-10,"['both empty', 'equal']",False,True
+CVE-2024-4877,2025-05-03,"['both empty', 'equal']",False,True
+CVE-2024-4877,2025-07-02,"['both empty', 'equal']",False,True
+CVE-2024-57726,2025-01-22,['both empty'],False,False
+CVE-2024-57726,2025-02-14,"['both empty', 'equal']",False,True
+CVE-2024-57726,2025-04-15,"['both empty', 'equal']",False,True
+CVE-2025-1091,2025-03-04,"['both empty', 'equal']",False,True
+CVE-2025-1091,2025-03-27,"['both empty', 'equal']",False,True
+CVE-2025-1091,2025-05-26,"['both empty', 'equal']",False,True
+CVE-2025-25181,2025-02-10,"['both empty', 'equal']",False,True
+CVE-2025-25181,2025-03-05,"['both empty', 'equal']",False,True
+CVE-2025-25181,2025-05-04,"['both empty', 'equal']",False,True
+CVE-2025-26633,2025-03-18,"['both empty', 'different', 'equal']",True,True
+CVE-2025-26633,2025-04-10,"['both empty', 'different', 'equal']",True,True
+CVE-2025-26633,2025-06-09,"['both empty', 'different', 'equal']",True,True
+CVE-2025-26994,2025-03-10,"['both empty', 'equal']",False,True
+CVE-2025-26994,2025-04-02,"['both empty', 'equal']",False,True
+CVE-2025-26994,2025-06-01,"['both empty', 'equal']",False,True
+CVE-2025-48633,2025-12-15,"['both empty', 'equal']",False,True
+CVE-2025-48633,2026-01-07,"['both empty', 'equal']",False,True
+CVE-2025-48633,2026-03-08,"['both empty', 'equal']",False,True
+CVE-2025-58360,2025-12-02,"['both empty', 'equal']",False,True
+CVE-2025-58360,2025-12-25,"['both empty', 'equal']",False,True
+CVE-2025-58360,2026-02-23,"['both empty', 'equal']",False,True
+CVE-2025-6478,2025-06-29,"['S1_only expected', 'different', 'equal']",True,True
+CVE-2025-6478,2025-07-22,"['S1_only expected', 'different', 'equal']",True,True
+CVE-2025-6478,2025-09-20,"['S1_only expected', 'different', 'equal']",True,True

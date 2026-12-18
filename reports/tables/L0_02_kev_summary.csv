@@ -1,0 +1,9 @@
+Metric,Value
+Current catalogue entries,1814
+Historical commits examined,354
+Corrupt commits skipped,1
+Entries first observed in history,565
+Entries observed within 1 day,556
+Entries with negative first-seen lag,4
+Entries removed from final catalogue,3
+Entries with dateAdded corrections,4

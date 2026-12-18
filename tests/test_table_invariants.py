@@ -32,3 +32,30 @@ def test_kev_lag_has_no_negative_with_final_dateadded():
 def test_dates_are_before_censoring():
     d = pd.read_csv(ROOT / "docs/protocol/l0_03_dates.csv").dropna(subset=["obs_date"])
     assert pd.to_datetime(d.obs_date).max() <= pd.Timestamp("2026-12-02")
+
+
+def test_nvd_asof_ambiguity_is_temporally_separated():
+    d = need("L0_03_s2_asof.csv")
+
+    assert {
+        "ambiguous_asof",
+        "ambiguous_today",
+        "ambiguous",
+    } <= set(d.columns)
+
+    assert (
+        d["ambiguous"] ==
+        (d["ambiguous_asof"] | d["ambiguous_today"])
+    ).all()
+
+    cpe = d[d["field"] == "CPE"]
+
+    assert cpe["ambiguous_asof"].sum() == 7
+    assert cpe["ambiguous_today"].sum() == 12
+
+    future_only = cpe[
+        ~cpe["ambiguous_asof"] & cpe["ambiguous_today"]
+    ]
+
+    assert len(future_only) == 5
+    assert future_only["cve"].nunique() == 3

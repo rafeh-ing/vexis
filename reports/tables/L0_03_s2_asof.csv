@@ -1,5 +1,5 @@
-cve,obs_date,field,src,known,n_asof,n_today,differs,ambiguous,asof,today
-CVE-2022-0995,2022-04-01,CPE,NIST,True,2.0,35,True,True,"OR
+cve,obs_date,field,src,known,n_asof,n_today,differs,ambiguous_asof,ambiguous_today,ambiguous,asof,today
+CVE-2022-0995,2022-04-01,CPE,NIST,True,2.0,35,True,False,True,True,"OR
      *cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:* versions up to (including) 5.16
      *cpe:2.3:o:linux:linux_kernel:5.17:-:*:*:*:*:*:*
@@ -87,11 +87,11 @@ CVE-2022-0995,2022-04-01,CPE,NIST,True,2.0,35,True,True,"OR
      *cpe:2.3:o:netapp:h615c_firmware:-:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:netapp:h700e_firmware:-:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:netapp:h700s_firmware:-:*:*:*:*:*:*:*"
-CVE-2022-0995,2022-04-01,CVSS V2,NIST,True,1.0,1,True,False,(AV:L/AC:L/Au:N/C:C/I:N/A:C),(AV:L/AC:L/Au:N/C:C/I:C/A:C)
-CVE-2022-0995,2022-04-01,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-0995,2022-04-01,CVSS V3.1,NIST,True,1.0,1,True,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-0995,2022-04-01,CWE,NIST,True,1.0,1,False,False,CWE-787,CWE-787
-CVE-2022-0995,2022-04-24,CPE,NIST,True,2.0,35,True,True,"OR
+CVE-2022-0995,2022-04-01,CVSS V2,NIST,True,1.0,1,True,False,False,False,(AV:L/AC:L/Au:N/C:C/I:N/A:C),(AV:L/AC:L/Au:N/C:C/I:C/A:C)
+CVE-2022-0995,2022-04-01,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-0995,2022-04-01,CVSS V3.1,NIST,True,1.0,1,True,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-0995,2022-04-01,CWE,NIST,True,1.0,1,False,False,False,False,CWE-787,CWE-787
+CVE-2022-0995,2022-04-24,CPE,NIST,True,2.0,35,True,False,True,True,"OR
      *cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:* versions up to (including) 5.16
      *cpe:2.3:o:linux:linux_kernel:5.17:-:*:*:*:*:*:*
@@ -179,11 +179,11 @@ CVE-2022-0995,2022-04-24,CPE,NIST,True,2.0,35,True,True,"OR
      *cpe:2.3:o:netapp:h615c_firmware:-:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:netapp:h700e_firmware:-:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:netapp:h700s_firmware:-:*:*:*:*:*:*:*"
-CVE-2022-0995,2022-04-24,CVSS V2,NIST,True,1.0,1,True,False,(AV:L/AC:L/Au:N/C:C/I:N/A:C),(AV:L/AC:L/Au:N/C:C/I:C/A:C)
-CVE-2022-0995,2022-04-24,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-0995,2022-04-24,CVSS V3.1,NIST,True,1.0,1,True,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-0995,2022-04-24,CWE,NIST,True,1.0,1,False,False,CWE-787,CWE-787
-CVE-2022-0995,2022-06-23,CPE,NIST,True,2.0,35,True,True,"OR
+CVE-2022-0995,2022-04-24,CVSS V2,NIST,True,1.0,1,True,False,False,False,(AV:L/AC:L/Au:N/C:C/I:N/A:C),(AV:L/AC:L/Au:N/C:C/I:C/A:C)
+CVE-2022-0995,2022-04-24,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-0995,2022-04-24,CVSS V3.1,NIST,True,1.0,1,True,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-0995,2022-04-24,CWE,NIST,True,1.0,1,False,False,False,False,CWE-787,CWE-787
+CVE-2022-0995,2022-06-23,CPE,NIST,True,2.0,35,True,False,True,True,"OR
      *cpe:2.3:o:fedoraproject:fedora:35:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:linux:linux_kernel:*:*:*:*:*:*:*:* versions up to (including) 5.16
      *cpe:2.3:o:linux:linux_kernel:5.17:-:*:*:*:*:*:*
@@ -271,21 +271,21 @@ CVE-2022-0995,2022-06-23,CPE,NIST,True,2.0,35,True,True,"OR
      *cpe:2.3:o:netapp:h615c_firmware:-:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:netapp:h700e_firmware:-:*:*:*:*:*:*:*|OR
      *cpe:2.3:o:netapp:h700s_firmware:-:*:*:*:*:*:*:*"
-CVE-2022-0995,2022-06-23,CVSS V2,NIST,True,1.0,1,True,False,(AV:L/AC:L/Au:N/C:C/I:N/A:C),(AV:L/AC:L/Au:N/C:C/I:C/A:C)
-CVE-2022-0995,2022-06-23,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-0995,2022-06-23,CVSS V3.1,NIST,True,1.0,1,True,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-0995,2022-06-23,CWE,NIST,True,1.0,1,False,False,CWE-787,CWE-787
-CVE-2022-22587,2022-03-25,CPE,NIST,False,,1,True,False,,"OR
+CVE-2022-0995,2022-06-23,CVSS V2,NIST,True,1.0,1,True,False,False,False,(AV:L/AC:L/Au:N/C:C/I:N/A:C),(AV:L/AC:L/Au:N/C:C/I:C/A:C)
+CVE-2022-0995,2022-06-23,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-0995,2022-06-23,CVSS V3.1,NIST,True,1.0,1,True,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:H,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-0995,2022-06-23,CWE,NIST,True,1.0,1,False,False,False,False,CWE-787,CWE-787
+CVE-2022-22587,2022-03-25,CPE,NIST,False,,1,True,False,False,False,,"OR
      *cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:* versions up to (excluding) 15.3
      *cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:* versions up to (excluding) 15.3
      *cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:* versions up to (excluding) 11.6.3
      *cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:* versions from (including) 12.0 up to (excluding) 12.2"
-CVE-2022-22587,2022-03-25,CVSS V2,NIST,False,,1,True,False,,(AV:N/AC:L/Au:N/C:C/I:C/A:C)
-CVE-2022-22587,2022-03-25,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-22587,2022-03-25,CVSS V3.1,NIST,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-22587,2022-03-25,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-787
-CVE-2022-22587,2022-03-25,CWE,NIST,False,,1,True,False,,CWE-787
-CVE-2022-22587,2022-04-17,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-22587,2022-03-25,CVSS V2,NIST,False,,1,True,False,False,False,,(AV:N/AC:L/Au:N/C:C/I:C/A:C)
+CVE-2022-22587,2022-03-25,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-22587,2022-03-25,CVSS V3.1,NIST,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-22587,2022-03-25,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-787
+CVE-2022-22587,2022-03-25,CWE,NIST,False,,1,True,False,False,False,,CWE-787
+CVE-2022-22587,2022-04-17,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:* versions up to (excluding) 15.3
      *cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:* versions up to (excluding) 15.3
      *cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:* versions up to (excluding) 11.6.3
@@ -294,12 +294,12 @@ CVE-2022-22587,2022-04-17,CPE,NIST,True,1.0,1,False,False,"OR
      *cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:* versions up to (excluding) 15.3
      *cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:* versions up to (excluding) 11.6.3
      *cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:* versions from (including) 12.0 up to (excluding) 12.2"
-CVE-2022-22587,2022-04-17,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:C/I:C/A:C),(AV:N/AC:L/Au:N/C:C/I:C/A:C)
-CVE-2022-22587,2022-04-17,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-22587,2022-04-17,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-22587,2022-04-17,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-787
-CVE-2022-22587,2022-04-17,CWE,NIST,True,1.0,1,False,False,CWE-787,CWE-787
-CVE-2022-22587,2022-06-16,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-22587,2022-04-17,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:C/I:C/A:C),(AV:N/AC:L/Au:N/C:C/I:C/A:C)
+CVE-2022-22587,2022-04-17,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-22587,2022-04-17,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-22587,2022-04-17,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-787
+CVE-2022-22587,2022-04-17,CWE,NIST,True,1.0,1,False,False,False,False,CWE-787,CWE-787
+CVE-2022-22587,2022-06-16,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:o:apple:ipados:*:*:*:*:*:*:*:* versions up to (excluding) 15.3
      *cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:* versions up to (excluding) 15.3
      *cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:* versions up to (excluding) 11.6.3
@@ -308,77 +308,77 @@ CVE-2022-22587,2022-06-16,CPE,NIST,True,1.0,1,False,False,"OR
      *cpe:2.3:o:apple:iphone_os:*:*:*:*:*:*:*:* versions up to (excluding) 15.3
      *cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:* versions up to (excluding) 11.6.3
      *cpe:2.3:o:apple:macos:*:*:*:*:*:*:*:* versions from (including) 12.0 up to (excluding) 12.2"
-CVE-2022-22587,2022-06-16,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:C/I:C/A:C),(AV:N/AC:L/Au:N/C:C/I:C/A:C)
-CVE-2022-22587,2022-06-16,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-22587,2022-06-16,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-22587,2022-06-16,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-787
-CVE-2022-22587,2022-06-16,CWE,NIST,True,1.0,1,False,False,CWE-787,CWE-787
-CVE-2022-22850,2022-02-02,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-22587,2022-06-16,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:C/I:C/A:C),(AV:N/AC:L/Au:N/C:C/I:C/A:C)
+CVE-2022-22587,2022-06-16,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-22587,2022-06-16,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-22587,2022-06-16,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-787
+CVE-2022-22587,2022-06-16,CWE,NIST,True,1.0,1,False,False,False,False,CWE-787,CWE-787
+CVE-2022-22850,2022-02-02,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:hospital\'s_patient_records_management_system_project:hospital\'s_patient_records_management_system:1.0:*:*:*:*:*:*:*","OR
      *cpe:2.3:a:hospital\'s_patient_records_management_system_project:hospital\'s_patient_records_management_system:1.0:*:*:*:*:*:*:*"
-CVE-2022-22850,2022-02-02,CVSS V2 Metadata,NIST,True,1.0,1,False,False,Victim must voluntarily interact with attack mechanism,Victim must voluntarily interact with attack mechanism
-CVE-2022-22850,2022-02-02,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:M/Au:S/C:N/I:P/A:N),(AV:N/AC:M/Au:S/C:N/I:P/A:N)
-CVE-2022-22850,2022-02-02,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-22850,2022-02-02,CWE,NIST,True,1.0,1,False,False,CWE-79,CWE-79
-CVE-2022-22850,2022-02-25,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-22850,2022-02-02,CVSS V2 Metadata,NIST,True,1.0,1,False,False,False,False,Victim must voluntarily interact with attack mechanism,Victim must voluntarily interact with attack mechanism
+CVE-2022-22850,2022-02-02,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:M/Au:S/C:N/I:P/A:N),(AV:N/AC:M/Au:S/C:N/I:P/A:N)
+CVE-2022-22850,2022-02-02,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-22850,2022-02-02,CWE,NIST,True,1.0,1,False,False,False,False,CWE-79,CWE-79
+CVE-2022-22850,2022-02-25,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:hospital\'s_patient_records_management_system_project:hospital\'s_patient_records_management_system:1.0:*:*:*:*:*:*:*","OR
      *cpe:2.3:a:hospital\'s_patient_records_management_system_project:hospital\'s_patient_records_management_system:1.0:*:*:*:*:*:*:*"
-CVE-2022-22850,2022-02-25,CVSS V2 Metadata,NIST,True,1.0,1,False,False,Victim must voluntarily interact with attack mechanism,Victim must voluntarily interact with attack mechanism
-CVE-2022-22850,2022-02-25,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:M/Au:S/C:N/I:P/A:N),(AV:N/AC:M/Au:S/C:N/I:P/A:N)
-CVE-2022-22850,2022-02-25,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-22850,2022-02-25,CWE,NIST,True,1.0,1,False,False,CWE-79,CWE-79
-CVE-2022-22850,2022-04-26,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-22850,2022-02-25,CVSS V2 Metadata,NIST,True,1.0,1,False,False,False,False,Victim must voluntarily interact with attack mechanism,Victim must voluntarily interact with attack mechanism
+CVE-2022-22850,2022-02-25,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:M/Au:S/C:N/I:P/A:N),(AV:N/AC:M/Au:S/C:N/I:P/A:N)
+CVE-2022-22850,2022-02-25,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-22850,2022-02-25,CWE,NIST,True,1.0,1,False,False,False,False,CWE-79,CWE-79
+CVE-2022-22850,2022-04-26,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:hospital\'s_patient_records_management_system_project:hospital\'s_patient_records_management_system:1.0:*:*:*:*:*:*:*","OR
      *cpe:2.3:a:hospital\'s_patient_records_management_system_project:hospital\'s_patient_records_management_system:1.0:*:*:*:*:*:*:*"
-CVE-2022-22850,2022-04-26,CVSS V2 Metadata,NIST,True,1.0,1,False,False,Victim must voluntarily interact with attack mechanism,Victim must voluntarily interact with attack mechanism
-CVE-2022-22850,2022-04-26,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:M/Au:S/C:N/I:P/A:N),(AV:N/AC:M/Au:S/C:N/I:P/A:N)
-CVE-2022-22850,2022-04-26,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-22850,2022-04-26,CWE,NIST,True,1.0,1,False,False,CWE-79,CWE-79
-CVE-2022-26077,2022-06-01,CPE,NIST,False,,1,True,False,,"OR
+CVE-2022-22850,2022-04-26,CVSS V2 Metadata,NIST,True,1.0,1,False,False,False,False,Victim must voluntarily interact with attack mechanism,Victim must voluntarily interact with attack mechanism
+CVE-2022-22850,2022-04-26,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:M/Au:S/C:N/I:P/A:N),(AV:N/AC:M/Au:S/C:N/I:P/A:N)
+CVE-2022-22850,2022-04-26,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-22850,2022-04-26,CWE,NIST,True,1.0,1,False,False,False,False,CWE-79,CWE-79
+CVE-2022-26077,2022-06-01,CPE,NIST,False,,1,True,False,False,False,,"OR
      *cpe:2.3:a:openautomationsoftware:oas_platform:16.00.0112:*:*:*:*:*:*:*"
-CVE-2022-26077,2022-06-01,CVSS V2,NIST,False,,1,True,False,,(AV:N/AC:L/Au:N/C:P/I:N/A:N)
-CVE-2022-26077,2022-06-01,CVSS V3,talos-cna@cisco.com,False,,0,True,False,,
-CVE-2022-26077,2022-06-01,CVSS V3.1,NIST,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2022-26077,2022-06-01,CVSS V3.1,talos-cna@cisco.com,False,,1,True,False,,Talos AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2022-26077,2022-06-01,CWE,NIST,False,,1,True,False,,CWE-319
-CVE-2022-26077,2022-06-24,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-26077,2022-06-01,CVSS V2,NIST,False,,1,True,False,False,False,,(AV:N/AC:L/Au:N/C:P/I:N/A:N)
+CVE-2022-26077,2022-06-01,CVSS V3,talos-cna@cisco.com,False,,0,True,False,False,False,,
+CVE-2022-26077,2022-06-01,CVSS V3.1,NIST,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2022-26077,2022-06-01,CVSS V3.1,talos-cna@cisco.com,False,,1,True,False,False,False,,Talos AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2022-26077,2022-06-01,CWE,NIST,False,,1,True,False,False,False,,CWE-319
+CVE-2022-26077,2022-06-24,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:openautomationsoftware:oas_platform:16.00.0112:*:*:*:*:*:*:*","OR
      *cpe:2.3:a:openautomationsoftware:oas_platform:16.00.0112:*:*:*:*:*:*:*"
-CVE-2022-26077,2022-06-24,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:P/I:N/A:N),(AV:N/AC:L/Au:N/C:P/I:N/A:N)
-CVE-2022-26077,2022-06-24,CVSS V3,talos-cna@cisco.com,False,,0,True,False,,
-CVE-2022-26077,2022-06-24,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2022-26077,2022-06-24,CVSS V3.1,talos-cna@cisco.com,False,,1,True,False,,Talos AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2022-26077,2022-06-24,CWE,NIST,True,1.0,1,False,False,CWE-319,CWE-319
-CVE-2022-26077,2022-08-23,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-26077,2022-06-24,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:P/I:N/A:N),(AV:N/AC:L/Au:N/C:P/I:N/A:N)
+CVE-2022-26077,2022-06-24,CVSS V3,talos-cna@cisco.com,False,,0,True,False,False,False,,
+CVE-2022-26077,2022-06-24,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2022-26077,2022-06-24,CVSS V3.1,talos-cna@cisco.com,False,,1,True,False,False,False,,Talos AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2022-26077,2022-06-24,CWE,NIST,True,1.0,1,False,False,False,False,CWE-319,CWE-319
+CVE-2022-26077,2022-08-23,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:openautomationsoftware:oas_platform:16.00.0112:*:*:*:*:*:*:*","OR
      *cpe:2.3:a:openautomationsoftware:oas_platform:16.00.0112:*:*:*:*:*:*:*"
-CVE-2022-26077,2022-08-23,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:P/I:N/A:N),(AV:N/AC:L/Au:N/C:P/I:N/A:N)
-CVE-2022-26077,2022-08-23,CVSS V3,talos-cna@cisco.com,False,,0,True,False,,
-CVE-2022-26077,2022-08-23,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2022-26077,2022-08-23,CVSS V3.1,talos-cna@cisco.com,False,,1,True,False,,Talos AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2022-26077,2022-08-23,CWE,NIST,True,1.0,1,False,False,CWE-319,CWE-319
-CVE-2022-26954,2022-10-27,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-26077,2022-08-23,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:P/I:N/A:N),(AV:N/AC:L/Au:N/C:P/I:N/A:N)
+CVE-2022-26077,2022-08-23,CVSS V3,talos-cna@cisco.com,False,,0,True,False,False,False,,
+CVE-2022-26077,2022-08-23,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2022-26077,2022-08-23,CVSS V3.1,talos-cna@cisco.com,False,,1,True,False,False,False,,Talos AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2022-26077,2022-08-23,CWE,NIST,True,1.0,1,False,False,False,False,CWE-319,CWE-319
+CVE-2022-26954,2022-10-27,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:nopcommerce:nopcommerce:*:*:*:*:*:*:*:* versions from (including) 4.10 up to (excluding) 4.50.2","OR
      *cpe:2.3:a:nopcommerce:nopcommerce:*:*:*:*:*:*:*:* versions from (including) 4.10 up to (excluding) 4.50.2"
-CVE-2022-26954,2022-10-27,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-26954,2022-10-27,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-26954,2022-10-27,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-601
-CVE-2022-26954,2022-10-27,CWE,NIST,True,1.0,1,False,False,CWE-601,CWE-601
-CVE-2022-26954,2022-11-19,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-26954,2022-10-27,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-26954,2022-10-27,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-26954,2022-10-27,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-601
+CVE-2022-26954,2022-10-27,CWE,NIST,True,1.0,1,False,False,False,False,CWE-601,CWE-601
+CVE-2022-26954,2022-11-19,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:nopcommerce:nopcommerce:*:*:*:*:*:*:*:* versions from (including) 4.10 up to (excluding) 4.50.2","OR
      *cpe:2.3:a:nopcommerce:nopcommerce:*:*:*:*:*:*:*:* versions from (including) 4.10 up to (excluding) 4.50.2"
-CVE-2022-26954,2022-11-19,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-26954,2022-11-19,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-26954,2022-11-19,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-601
-CVE-2022-26954,2022-11-19,CWE,NIST,True,1.0,1,False,False,CWE-601,CWE-601
-CVE-2022-26954,2023-01-18,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2022-26954,2022-11-19,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-26954,2022-11-19,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-26954,2022-11-19,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-601
+CVE-2022-26954,2022-11-19,CWE,NIST,True,1.0,1,False,False,False,False,CWE-601,CWE-601
+CVE-2022-26954,2023-01-18,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:nopcommerce:nopcommerce:*:*:*:*:*:*:*:* versions from (including) 4.10 up to (excluding) 4.50.2","OR
      *cpe:2.3:a:nopcommerce:nopcommerce:*:*:*:*:*:*:*:* versions from (including) 4.10 up to (excluding) 4.50.2"
-CVE-2022-26954,2023-01-18,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-26954,2023-01-18,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2022-26954,2023-01-18,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-601
-CVE-2022-26954,2023-01-18,CWE,NIST,True,1.0,1,False,False,CWE-601,CWE-601
-CVE-2022-27924,2022-04-27,CPE,NIST,False,,2,True,False,,"
+CVE-2022-26954,2023-01-18,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-26954,2023-01-18,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2022-26954,2023-01-18,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-601
+CVE-2022-26954,2023-01-18,CWE,NIST,True,1.0,1,False,False,False,False,CWE-601,CWE-601
+CVE-2022-27924,2022-04-27,CPE,NIST,False,,2,True,False,False,False,,"
 OR
           *cpe:2.3:a:synacor:zimbra_collaboration_suite:8.8.15:p1:*:*:*:*:*:*
           *cpe:2.3:a:synacor:zimbra_collaboration_suite:8.8.15:-:*:*:*:*:*:*
@@ -438,12 +438,12 @@ OR
           *cpe:2.3:a:synacor:zimbra_collaboration_suite:8.8.15:p31:*:*:*:*:*:*|OR
      *cpe:2.3:a:zimbra:collaboration:8.8.15:-:*:*:*:*:*:*
      *cpe:2.3:a:zimbra:collaboration:9.0.0:-:*:*:*:*:*:*"
-CVE-2022-27924,2022-04-27,CVSS V2,NIST,False,,1,True,False,,(AV:N/AC:L/Au:N/C:N/I:P/A:N)
-CVE-2022-27924,2022-04-27,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-27924,2022-04-27,CVSS V3.1,NIST,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
-CVE-2022-27924,2022-04-27,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-74
-CVE-2022-27924,2022-04-27,CWE,NIST,False,,1,True,False,,CWE-74
-CVE-2022-27924,2022-05-20,CPE,NIST,True,1.0,2,True,False,"OR
+CVE-2022-27924,2022-04-27,CVSS V2,NIST,False,,1,True,False,False,False,,(AV:N/AC:L/Au:N/C:N/I:P/A:N)
+CVE-2022-27924,2022-04-27,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-27924,2022-04-27,CVSS V3.1,NIST,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
+CVE-2022-27924,2022-04-27,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-74
+CVE-2022-27924,2022-04-27,CWE,NIST,False,,1,True,False,False,False,,CWE-74
+CVE-2022-27924,2022-05-20,CPE,NIST,True,1.0,2,True,False,False,False,"OR
      *cpe:2.3:a:zimbra:collaboration:8.8.15:-:*:*:*:*:*:*
      *cpe:2.3:a:zimbra:collaboration:9.0.0:-:*:*:*:*:*:*","
 OR
@@ -505,12 +505,12 @@ OR
           *cpe:2.3:a:synacor:zimbra_collaboration_suite:8.8.15:p31:*:*:*:*:*:*|OR
      *cpe:2.3:a:zimbra:collaboration:8.8.15:-:*:*:*:*:*:*
      *cpe:2.3:a:zimbra:collaboration:9.0.0:-:*:*:*:*:*:*"
-CVE-2022-27924,2022-05-20,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
-CVE-2022-27924,2022-05-20,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-27924,2022-05-20,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
-CVE-2022-27924,2022-05-20,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-74
-CVE-2022-27924,2022-05-20,CWE,NIST,True,1.0,1,False,False,CWE-74,CWE-74
-CVE-2022-27924,2022-07-19,CPE,NIST,True,1.0,2,True,False,"OR
+CVE-2022-27924,2022-05-20,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
+CVE-2022-27924,2022-05-20,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-27924,2022-05-20,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
+CVE-2022-27924,2022-05-20,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-74
+CVE-2022-27924,2022-05-20,CWE,NIST,True,1.0,1,False,False,False,False,CWE-74,CWE-74
+CVE-2022-27924,2022-07-19,CPE,NIST,True,1.0,2,True,False,False,False,"OR
      *cpe:2.3:a:zimbra:collaboration:8.8.15:-:*:*:*:*:*:*
      *cpe:2.3:a:zimbra:collaboration:9.0.0:-:*:*:*:*:*:*","
 OR
@@ -572,23 +572,23 @@ OR
           *cpe:2.3:a:synacor:zimbra_collaboration_suite:8.8.15:p31:*:*:*:*:*:*|OR
      *cpe:2.3:a:zimbra:collaboration:8.8.15:-:*:*:*:*:*:*
      *cpe:2.3:a:zimbra:collaboration:9.0.0:-:*:*:*:*:*:*"
-CVE-2022-27924,2022-07-19,CVSS V2,NIST,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
-CVE-2022-27924,2022-07-19,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2022-27924,2022-07-19,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
-CVE-2022-27924,2022-07-19,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-74
-CVE-2022-27924,2022-07-19,CWE,NIST,True,1.0,1,False,False,CWE-74,CWE-74
-CVE-2024-11026,2024-11-15,CPE,NIST,False,,1,True,True,,"AND
+CVE-2022-27924,2022-07-19,CVSS V2,NIST,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
+CVE-2022-27924,2022-07-19,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2022-27924,2022-07-19,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
+CVE-2022-27924,2022-07-19,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-74
+CVE-2022-27924,2022-07-19,CWE,NIST,True,1.0,1,False,False,False,False,CWE-74,CWE-74
+CVE-2024-11026,2024-11-15,CPE,NIST,False,,1,True,False,True,True,,"AND
      OR
           *cpe:2.3:a:free-now:freenow:12.10.0:*:*:*:*:*:*:*
      OR
           cpe:2.3:o:google:android:-:*:*:*:*:*:*:*"
-CVE-2024-11026,2024-11-15,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N),VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N)
-CVE-2024-11026,2024-11-15,CVSS V3.1,NIST,False,,1,True,False,,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
-CVE-2024-11026,2024-11-15,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
-CVE-2024-11026,2024-11-15,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
-CVE-2024-11026,2024-11-15,CWE,NIST,False,,1,True,False,,CWE-798
-CVE-2024-11026,2024-11-15,CWE,cna@vuldb.com,True,2.0,2,False,False,VulDB CWE-255|VulDB CWE-259,VulDB CWE-255|VulDB CWE-259
-CVE-2024-11026,2024-12-08,CPE,NIST,True,1.0,1,False,True,"AND
+CVE-2024-11026,2024-11-15,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N),VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N)
+CVE-2024-11026,2024-11-15,CVSS V3.1,NIST,False,,1,True,False,False,False,,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
+CVE-2024-11026,2024-11-15,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+CVE-2024-11026,2024-11-15,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
+CVE-2024-11026,2024-11-15,CWE,NIST,False,,1,True,False,False,False,,CWE-798
+CVE-2024-11026,2024-11-15,CWE,cna@vuldb.com,True,2.0,2,False,False,False,False,VulDB CWE-255|VulDB CWE-259,VulDB CWE-255|VulDB CWE-259
+CVE-2024-11026,2024-12-08,CPE,NIST,True,1.0,1,False,True,True,True,"AND
      OR
           *cpe:2.3:a:free-now:freenow:12.10.0:*:*:*:*:*:*:*
      OR
@@ -597,13 +597,13 @@ CVE-2024-11026,2024-12-08,CPE,NIST,True,1.0,1,False,True,"AND
           *cpe:2.3:a:free-now:freenow:12.10.0:*:*:*:*:*:*:*
      OR
           cpe:2.3:o:google:android:-:*:*:*:*:*:*:*"
-CVE-2024-11026,2024-12-08,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N),VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N)
-CVE-2024-11026,2024-12-08,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
-CVE-2024-11026,2024-12-08,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
-CVE-2024-11026,2024-12-08,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
-CVE-2024-11026,2024-12-08,CWE,NIST,True,1.0,1,False,False,CWE-798,CWE-798
-CVE-2024-11026,2024-12-08,CWE,cna@vuldb.com,True,2.0,2,False,False,VulDB CWE-255|VulDB CWE-259,VulDB CWE-255|VulDB CWE-259
-CVE-2024-11026,2025-02-06,CPE,NIST,True,1.0,1,False,True,"AND
+CVE-2024-11026,2024-12-08,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N),VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N)
+CVE-2024-11026,2024-12-08,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
+CVE-2024-11026,2024-12-08,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+CVE-2024-11026,2024-12-08,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
+CVE-2024-11026,2024-12-08,CWE,NIST,True,1.0,1,False,False,False,False,CWE-798,CWE-798
+CVE-2024-11026,2024-12-08,CWE,cna@vuldb.com,True,2.0,2,False,False,False,False,VulDB CWE-255|VulDB CWE-259,VulDB CWE-255|VulDB CWE-259
+CVE-2024-11026,2025-02-06,CPE,NIST,True,1.0,1,False,True,True,True,"AND
      OR
           *cpe:2.3:a:free-now:freenow:12.10.0:*:*:*:*:*:*:*
      OR
@@ -612,19 +612,19 @@ CVE-2024-11026,2025-02-06,CPE,NIST,True,1.0,1,False,True,"AND
           *cpe:2.3:a:free-now:freenow:12.10.0:*:*:*:*:*:*:*
      OR
           cpe:2.3:o:google:android:-:*:*:*:*:*:*:*"
-CVE-2024-11026,2025-02-06,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N),VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N)
-CVE-2024-11026,2025-02-06,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
-CVE-2024-11026,2025-02-06,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
-CVE-2024-11026,2025-02-06,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
-CVE-2024-11026,2025-02-06,CWE,NIST,True,1.0,1,False,False,CWE-798,CWE-798
-CVE-2024-11026,2025-02-06,CWE,cna@vuldb.com,True,2.0,2,False,False,VulDB CWE-255|VulDB CWE-259,VulDB CWE-255|VulDB CWE-259
-CVE-2024-11153,2025-03-12,CVSS V3.1,security@wordfence.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
-CVE-2024-11153,2025-03-12,CWE,security@wordfence.com,True,1.0,1,False,False,CWE-200,CWE-200
-CVE-2024-11153,2025-04-04,CVSS V3.1,security@wordfence.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
-CVE-2024-11153,2025-04-04,CWE,security@wordfence.com,True,1.0,1,False,False,CWE-200,CWE-200
-CVE-2024-11153,2025-06-03,CVSS V3.1,security@wordfence.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
-CVE-2024-11153,2025-06-03,CWE,security@wordfence.com,True,1.0,1,False,False,CWE-200,CWE-200
-CVE-2024-20481,2024-10-30,CPE,NIST,True,2.0,92,True,False,"OR
+CVE-2024-11026,2025-02-06,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N),VulDB (AV:N/AC:H/Au:N/C:P/I:N/A:N)
+CVE-2024-11026,2025-02-06,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N,AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
+CVE-2024-11026,2025-02-06,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N,VulDB AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
+CVE-2024-11026,2025-02-06,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,False,False,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,VulDB CVSS:4.0/AV:N/AC:H/AT:N/PR:N/UI:N/VC:L/VI:N/VA:N/SC:N/SI:N/SA:N/E:X/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
+CVE-2024-11026,2025-02-06,CWE,NIST,True,1.0,1,False,False,False,False,CWE-798,CWE-798
+CVE-2024-11026,2025-02-06,CWE,cna@vuldb.com,True,2.0,2,False,False,False,False,VulDB CWE-255|VulDB CWE-259,VulDB CWE-255|VulDB CWE-259
+CVE-2024-11153,2025-03-12,CVSS V3.1,security@wordfence.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
+CVE-2024-11153,2025-03-12,CWE,security@wordfence.com,True,1.0,1,False,False,False,False,CWE-200,CWE-200
+CVE-2024-11153,2025-04-04,CVSS V3.1,security@wordfence.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
+CVE-2024-11153,2025-04-04,CWE,security@wordfence.com,True,1.0,1,False,False,False,False,CWE-200,CWE-200
+CVE-2024-11153,2025-06-03,CVSS V3.1,security@wordfence.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N
+CVE-2024-11153,2025-06-03,CWE,security@wordfence.com,True,1.0,1,False,False,False,False,CWE-200,CWE-200
+CVE-2024-20481,2024-10-30,CPE,NIST,True,2.0,92,True,False,False,False,"OR
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3:*:*:*:*:*:*:*
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3.1:*:*:*:*:*:*:*
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3.2:*:*:*:*:*:*:*
@@ -1293,11 +1293,11 @@ CVE-2024-20481,2024-10-30,CPE,NIST,True,2.0,92,True,False,"OR
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2:*:*:*:*:*:*:*
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.10:*:*:*:*:*:*:*
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.21:*:*:*:*:*:*:*"
-CVE-2024-20481,2024-10-30,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L
-CVE-2024-20481,2024-10-30,CVSS V3.1,psirt@cisco.com,True,1.0,1,False,False,"Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L","Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L"
-CVE-2024-20481,2024-10-30,CWE,NIST,True,1.0,1,False,False,CWE-772,CWE-772
-CVE-2024-20481,2024-10-30,CWE,psirt@cisco.com,True,1.0,1,False,False,"Cisco Systems, Inc. CWE-772","Cisco Systems, Inc. CWE-772"
-CVE-2024-20481,2024-11-22,CPE,NIST,True,2.0,92,True,False,"OR
+CVE-2024-20481,2024-10-30,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L
+CVE-2024-20481,2024-10-30,CVSS V3.1,psirt@cisco.com,True,1.0,1,False,False,False,False,"Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L","Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L"
+CVE-2024-20481,2024-10-30,CWE,NIST,True,1.0,1,False,False,False,False,CWE-772,CWE-772
+CVE-2024-20481,2024-10-30,CWE,psirt@cisco.com,True,1.0,1,False,False,False,False,"Cisco Systems, Inc. CWE-772","Cisco Systems, Inc. CWE-772"
+CVE-2024-20481,2024-11-22,CPE,NIST,True,2.0,92,True,False,False,False,"OR
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3:*:*:*:*:*:*:*
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3.1:*:*:*:*:*:*:*
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3.2:*:*:*:*:*:*:*
@@ -1966,11 +1966,11 @@ CVE-2024-20481,2024-11-22,CPE,NIST,True,2.0,92,True,False,"OR
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2:*:*:*:*:*:*:*
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.10:*:*:*:*:*:*:*
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.21:*:*:*:*:*:*:*"
-CVE-2024-20481,2024-11-22,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L
-CVE-2024-20481,2024-11-22,CVSS V3.1,psirt@cisco.com,True,1.0,1,False,False,"Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L","Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L"
-CVE-2024-20481,2024-11-22,CWE,NIST,True,1.0,1,False,False,CWE-772,CWE-772
-CVE-2024-20481,2024-11-22,CWE,psirt@cisco.com,True,1.0,1,False,False,"Cisco Systems, Inc. CWE-772","Cisco Systems, Inc. CWE-772"
-CVE-2024-20481,2025-01-21,CPE,NIST,True,2.0,92,True,False,"OR
+CVE-2024-20481,2024-11-22,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L
+CVE-2024-20481,2024-11-22,CVSS V3.1,psirt@cisco.com,True,1.0,1,False,False,False,False,"Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L","Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L"
+CVE-2024-20481,2024-11-22,CWE,NIST,True,1.0,1,False,False,False,False,CWE-772,CWE-772
+CVE-2024-20481,2024-11-22,CWE,psirt@cisco.com,True,1.0,1,False,False,False,False,"Cisco Systems, Inc. CWE-772","Cisco Systems, Inc. CWE-772"
+CVE-2024-20481,2025-01-21,CPE,NIST,True,2.0,92,True,False,False,False,"OR
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3:*:*:*:*:*:*:*
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3.1:*:*:*:*:*:*:*
      *cpe:2.3:a:cisco:firepower_threat_defense_software:6.2.3.2:*:*:*:*:*:*:*
@@ -2639,11 +2639,11 @@ CVE-2024-20481,2025-01-21,CPE,NIST,True,2.0,92,True,False,"OR
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2:*:*:*:*:*:*:*
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.10:*:*:*:*:*:*:*
      *cpe:2.3:o:cisco:adaptive_security_appliance_software:9.20.2.21:*:*:*:*:*:*:*"
-CVE-2024-20481,2025-01-21,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L
-CVE-2024-20481,2025-01-21,CVSS V3.1,psirt@cisco.com,True,1.0,1,False,False,"Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L","Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L"
-CVE-2024-20481,2025-01-21,CWE,NIST,True,1.0,1,False,False,CWE-772,CWE-772
-CVE-2024-20481,2025-01-21,CWE,psirt@cisco.com,True,1.0,1,False,False,"Cisco Systems, Inc. CWE-772","Cisco Systems, Inc. CWE-772"
-CVE-2024-20710,2024-01-17,CPE,NIST,True,1.0,1,False,True,"AND
+CVE-2024-20481,2025-01-21,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L
+CVE-2024-20481,2025-01-21,CVSS V3.1,psirt@cisco.com,True,1.0,1,False,False,False,False,"Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L","Cisco Systems, Inc. AV:N/AC:L/PR:N/UI:N/S:C/C:N/I:N/A:L"
+CVE-2024-20481,2025-01-21,CWE,NIST,True,1.0,1,False,False,False,False,CWE-772,CWE-772
+CVE-2024-20481,2025-01-21,CWE,psirt@cisco.com,True,1.0,1,False,False,False,False,"Cisco Systems, Inc. CWE-772","Cisco Systems, Inc. CWE-772"
+CVE-2024-20710,2024-01-17,CPE,NIST,True,1.0,1,False,True,True,True,"AND
      OR
           *cpe:2.3:a:adobe:substance_3d_stager:*:*:*:*:*:*:*:* versions up to (including) 2.1.3
      OR
@@ -2654,10 +2654,10 @@ CVE-2024-20710,2024-01-17,CPE,NIST,True,1.0,1,False,True,"AND
      OR
           cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*
           cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*"
-CVE-2024-20710,2024-01-17,CVSS V3.1,NIST,True,1.0,1,False,False,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
-CVE-2024-20710,2024-01-17,CVSS V3.1,psirt@adobe.com,True,1.0,1,False,False,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
-CVE-2024-20710,2024-01-17,CWE,psirt@adobe.com,True,1.0,1,False,False,Adobe Systems Incorporated CWE-125,Adobe Systems Incorporated CWE-125
-CVE-2024-20710,2024-02-09,CPE,NIST,True,1.0,1,False,True,"AND
+CVE-2024-20710,2024-01-17,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+CVE-2024-20710,2024-01-17,CVSS V3.1,psirt@adobe.com,True,1.0,1,False,False,False,False,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+CVE-2024-20710,2024-01-17,CWE,psirt@adobe.com,True,1.0,1,False,False,False,False,Adobe Systems Incorporated CWE-125,Adobe Systems Incorporated CWE-125
+CVE-2024-20710,2024-02-09,CPE,NIST,True,1.0,1,False,True,True,True,"AND
      OR
           *cpe:2.3:a:adobe:substance_3d_stager:*:*:*:*:*:*:*:* versions up to (including) 2.1.3
      OR
@@ -2668,10 +2668,10 @@ CVE-2024-20710,2024-02-09,CPE,NIST,True,1.0,1,False,True,"AND
      OR
           cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*
           cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*"
-CVE-2024-20710,2024-02-09,CVSS V3.1,NIST,True,1.0,1,False,False,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
-CVE-2024-20710,2024-02-09,CVSS V3.1,psirt@adobe.com,True,1.0,1,False,False,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
-CVE-2024-20710,2024-02-09,CWE,psirt@adobe.com,True,1.0,1,False,False,Adobe Systems Incorporated CWE-125,Adobe Systems Incorporated CWE-125
-CVE-2024-20710,2024-04-09,CPE,NIST,True,1.0,1,False,True,"AND
+CVE-2024-20710,2024-02-09,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+CVE-2024-20710,2024-02-09,CVSS V3.1,psirt@adobe.com,True,1.0,1,False,False,False,False,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+CVE-2024-20710,2024-02-09,CWE,psirt@adobe.com,True,1.0,1,False,False,False,False,Adobe Systems Incorporated CWE-125,Adobe Systems Incorporated CWE-125
+CVE-2024-20710,2024-04-09,CPE,NIST,True,1.0,1,False,True,True,True,"AND
      OR
           *cpe:2.3:a:adobe:substance_3d_stager:*:*:*:*:*:*:*:* versions up to (including) 2.1.3
      OR
@@ -2682,35 +2682,35 @@ CVE-2024-20710,2024-04-09,CPE,NIST,True,1.0,1,False,True,"AND
      OR
           cpe:2.3:o:apple:macos:-:*:*:*:*:*:*:*
           cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*"
-CVE-2024-20710,2024-04-09,CVSS V3.1,NIST,True,1.0,1,False,False,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
-CVE-2024-20710,2024-04-09,CVSS V3.1,psirt@adobe.com,True,1.0,1,False,False,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
-CVE-2024-20710,2024-04-09,CWE,psirt@adobe.com,True,1.0,1,False,False,Adobe Systems Incorporated CWE-125,Adobe Systems Incorporated CWE-125
-CVE-2024-21287,2024-11-25,CPE,NIST,False,,1,True,False,,"OR
+CVE-2024-20710,2024-04-09,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+CVE-2024-20710,2024-04-09,CVSS V3.1,psirt@adobe.com,True,1.0,1,False,False,False,False,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N,Adobe Systems Incorporated AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N
+CVE-2024-20710,2024-04-09,CWE,psirt@adobe.com,True,1.0,1,False,False,False,False,Adobe Systems Incorporated CWE-125,Adobe Systems Incorporated CWE-125
+CVE-2024-21287,2024-11-25,CPE,NIST,False,,1,True,False,False,False,,"OR
      *cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*"
-CVE-2024-21287,2024-11-25,CVSS V3.1,secalert_us@oracle.com,True,1.0,1,False,False,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2024-21287,2024-11-25,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,CISA-ADP CWE-863,CISA-ADP CWE-863
-CVE-2024-21287,2024-11-25,CWE,NIST,False,,1,True,False,,CWE-863
-CVE-2024-21287,2024-12-18,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2024-21287,2024-11-25,CVSS V3.1,secalert_us@oracle.com,True,1.0,1,False,False,False,False,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2024-21287,2024-11-25,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,CISA-ADP CWE-863,CISA-ADP CWE-863
+CVE-2024-21287,2024-11-25,CWE,NIST,False,,1,True,False,False,False,,CWE-863
+CVE-2024-21287,2024-12-18,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*","OR
      *cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*"
-CVE-2024-21287,2024-12-18,CVSS V3.1,secalert_us@oracle.com,True,1.0,1,False,False,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2024-21287,2024-12-18,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,CISA-ADP CWE-863,CISA-ADP CWE-863
-CVE-2024-21287,2024-12-18,CWE,NIST,True,1.0,1,False,False,CWE-863,CWE-863
-CVE-2024-21287,2025-02-16,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2024-21287,2024-12-18,CVSS V3.1,secalert_us@oracle.com,True,1.0,1,False,False,False,False,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2024-21287,2024-12-18,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,CISA-ADP CWE-863,CISA-ADP CWE-863
+CVE-2024-21287,2024-12-18,CWE,NIST,True,1.0,1,False,False,False,False,CWE-863,CWE-863
+CVE-2024-21287,2025-02-16,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*","OR
      *cpe:2.3:a:oracle:agile_product_lifecycle_management:9.3.6:*:*:*:*:*:*:*"
-CVE-2024-21287,2025-02-16,CVSS V3.1,secalert_us@oracle.com,True,1.0,1,False,False,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2024-21287,2025-02-16,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,CISA-ADP CWE-863,CISA-ADP CWE-863
-CVE-2024-21287,2025-02-16,CWE,NIST,True,1.0,1,False,False,CWE-863,CWE-863
-CVE-2024-4877,2025-04-10,CPE,NIST,False,,1,True,True,,"AND
+CVE-2024-21287,2025-02-16,CVSS V3.1,secalert_us@oracle.com,True,1.0,1,False,False,False,False,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,Oracle AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2024-21287,2025-02-16,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,CISA-ADP CWE-863,CISA-ADP CWE-863
+CVE-2024-21287,2025-02-16,CWE,NIST,True,1.0,1,False,False,False,False,CWE-863,CWE-863
+CVE-2024-4877,2025-04-10,CPE,NIST,False,,1,True,False,True,True,,"AND
      OR
           *cpe:2.3:a:openvpn:openvpn:*:*:*:*:community:*:*:* versions from (including) 2.4.0 up to (excluding) 2.6.11
      OR
           cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*"
-CVE-2024-4877,2025-04-10,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2024-4877,2025-04-10,CWE,NIST,False,,1,True,False,,NVD-CWE-noinfo
-CVE-2024-4877,2025-04-10,CWE,security@openvpn.net,True,1.0,1,False,False,CWE-268,CWE-268
-CVE-2024-4877,2025-05-03,CPE,NIST,True,1.0,1,False,True,"AND
+CVE-2024-4877,2025-04-10,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2024-4877,2025-04-10,CWE,NIST,False,,1,True,False,False,False,,NVD-CWE-noinfo
+CVE-2024-4877,2025-04-10,CWE,security@openvpn.net,True,1.0,1,False,False,False,False,CWE-268,CWE-268
+CVE-2024-4877,2025-05-03,CPE,NIST,True,1.0,1,False,True,True,True,"AND
      OR
           *cpe:2.3:a:openvpn:openvpn:*:*:*:*:community:*:*:* versions from (including) 2.4.0 up to (excluding) 2.6.11
      OR
@@ -2719,10 +2719,10 @@ CVE-2024-4877,2025-05-03,CPE,NIST,True,1.0,1,False,True,"AND
           *cpe:2.3:a:openvpn:openvpn:*:*:*:*:community:*:*:* versions from (including) 2.4.0 up to (excluding) 2.6.11
      OR
           cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*"
-CVE-2024-4877,2025-05-03,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2024-4877,2025-05-03,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2024-4877,2025-05-03,CWE,security@openvpn.net,True,1.0,1,False,False,CWE-268,CWE-268
-CVE-2024-4877,2025-07-02,CPE,NIST,True,1.0,1,False,True,"AND
+CVE-2024-4877,2025-05-03,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2024-4877,2025-05-03,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2024-4877,2025-05-03,CWE,security@openvpn.net,True,1.0,1,False,False,False,False,CWE-268,CWE-268
+CVE-2024-4877,2025-07-02,CPE,NIST,True,1.0,1,False,True,True,True,"AND
      OR
           *cpe:2.3:a:openvpn:openvpn:*:*:*:*:community:*:*:* versions from (including) 2.4.0 up to (excluding) 2.6.11
      OR
@@ -2731,62 +2731,62 @@ CVE-2024-4877,2025-07-02,CPE,NIST,True,1.0,1,False,True,"AND
           *cpe:2.3:a:openvpn:openvpn:*:*:*:*:community:*:*:* versions from (including) 2.4.0 up to (excluding) 2.6.11
      OR
           cpe:2.3:o:microsoft:windows:-:*:*:*:*:*:*:*"
-CVE-2024-4877,2025-07-02,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
-CVE-2024-4877,2025-07-02,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2024-4877,2025-07-02,CWE,security@openvpn.net,True,1.0,1,False,False,CWE-268,CWE-268
-CVE-2024-57726,2025-01-22,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2024-4877,2025-07-02,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H
+CVE-2024-4877,2025-07-02,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2024-4877,2025-07-02,CWE,security@openvpn.net,True,1.0,1,False,False,False,False,CWE-268,CWE-268
+CVE-2024-57726,2025-01-22,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:simple-help:simplehelp:*:*:*:*:*:*:*:* versions up to (excluding) 5.5.8","OR
      *cpe:2.3:a:simple-help:simplehelp:*:*:*:*:*:*:*:* versions up to (excluding) 5.5.8"
-CVE-2024-57726,2025-01-22,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
-CVE-2024-57726,2025-01-22,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
-CVE-2024-57726,2025-01-22,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,,CWE-862
-CVE-2024-57726,2025-01-22,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2024-57726,2025-02-14,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2024-57726,2025-01-22,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
+CVE-2024-57726,2025-01-22,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
+CVE-2024-57726,2025-01-22,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,False,,1,True,False,False,False,,CWE-862
+CVE-2024-57726,2025-01-22,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2024-57726,2025-02-14,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:simple-help:simplehelp:*:*:*:*:*:*:*:* versions up to (excluding) 5.5.8","OR
      *cpe:2.3:a:simple-help:simplehelp:*:*:*:*:*:*:*:* versions up to (excluding) 5.5.8"
-CVE-2024-57726,2025-02-14,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
-CVE-2024-57726,2025-02-14,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
-CVE-2024-57726,2025-02-14,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,CWE-862,CWE-862
-CVE-2024-57726,2025-02-14,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2024-57726,2025-04-15,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2024-57726,2025-02-14,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
+CVE-2024-57726,2025-02-14,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
+CVE-2024-57726,2025-02-14,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,CWE-862,CWE-862
+CVE-2024-57726,2025-02-14,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2024-57726,2025-04-15,CPE,NIST,True,1.0,1,False,False,False,False,"OR
      *cpe:2.3:a:simple-help:simplehelp:*:*:*:*:*:*:*:* versions up to (excluding) 5.5.8","OR
      *cpe:2.3:a:simple-help:simplehelp:*:*:*:*:*:*:*:* versions up to (excluding) 5.5.8"
-CVE-2024-57726,2025-04-15,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
-CVE-2024-57726,2025-04-15,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
-CVE-2024-57726,2025-04-15,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,CWE-862,CWE-862
-CVE-2024-57726,2025-04-15,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2025-1091,2025-03-04,CVSS V3.1,vulnreport@tenable.com,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N
-CVE-2025-1091,2025-03-04,CWE,vulnreport@tenable.com,True,1.0,1,False,False,CWE-862,CWE-862
-CVE-2025-1091,2025-03-27,CVSS V3.1,vulnreport@tenable.com,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N
-CVE-2025-1091,2025-03-27,CWE,vulnreport@tenable.com,True,1.0,1,False,False,CWE-862,CWE-862
-CVE-2025-1091,2025-05-26,CVSS V3.1,vulnreport@tenable.com,True,1.0,1,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N
-CVE-2025-1091,2025-05-26,CWE,vulnreport@tenable.com,True,1.0,1,False,False,CWE-862,CWE-862
-CVE-2025-25181,2025-02-10,CPE,NIST,False,,1,True,False,,"OR
+CVE-2024-57726,2025-04-15,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
+CVE-2024-57726,2025-04-15,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H,AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H
+CVE-2024-57726,2025-04-15,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,CWE-862,CWE-862
+CVE-2024-57726,2025-04-15,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2025-1091,2025-03-04,CVSS V3.1,vulnreport@tenable.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N
+CVE-2025-1091,2025-03-04,CWE,vulnreport@tenable.com,True,1.0,1,False,False,False,False,CWE-862,CWE-862
+CVE-2025-1091,2025-03-27,CVSS V3.1,vulnreport@tenable.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N
+CVE-2025-1091,2025-03-27,CWE,vulnreport@tenable.com,True,1.0,1,False,False,False,False,CWE-862,CWE-862
+CVE-2025-1091,2025-05-26,CVSS V3.1,vulnreport@tenable.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N,AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N
+CVE-2025-1091,2025-05-26,CWE,vulnreport@tenable.com,True,1.0,1,False,False,False,False,CWE-862,CWE-862
+CVE-2025-25181,2025-02-10,CPE,NIST,False,,1,True,False,False,False,,"OR
           *cpe:2.3:a:advantive:veracore:*:*:*:*:*:*:*:* versions from (excluding) 2025.1.1.3"
-CVE-2025-25181,2025-02-10,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,0,True,False,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N,
-CVE-2025-25181,2025-02-10,CVSS V3.1,NIST,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-25181,2025-02-10,CVSS V3.1,cve@mitre.org,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N
-CVE-2025-25181,2025-02-10,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,0,True,False,CWE-89,
-CVE-2025-25181,2025-02-10,CWE,NIST,False,,1,True,False,,CWE-89
-CVE-2025-25181,2025-02-10,CWE,cve@mitre.org,True,1.0,1,False,False,CWE-89,CWE-89
-CVE-2025-25181,2025-03-05,CPE,NIST,False,,1,True,False,,"OR
+CVE-2025-25181,2025-02-10,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,0,True,False,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N,
+CVE-2025-25181,2025-02-10,CVSS V3.1,NIST,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-25181,2025-02-10,CVSS V3.1,cve@mitre.org,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N
+CVE-2025-25181,2025-02-10,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,0,True,False,False,False,CWE-89,
+CVE-2025-25181,2025-02-10,CWE,NIST,False,,1,True,False,False,False,,CWE-89
+CVE-2025-25181,2025-02-10,CWE,cve@mitre.org,True,1.0,1,False,False,False,False,CWE-89,CWE-89
+CVE-2025-25181,2025-03-05,CPE,NIST,False,,1,True,False,False,False,,"OR
           *cpe:2.3:a:advantive:veracore:*:*:*:*:*:*:*:* versions from (excluding) 2025.1.1.3"
-CVE-2025-25181,2025-03-05,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,0.0,0,False,False,,
-CVE-2025-25181,2025-03-05,CVSS V3.1,NIST,False,,1,True,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-25181,2025-03-05,CVSS V3.1,cve@mitre.org,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N
-CVE-2025-25181,2025-03-05,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,0.0,0,False,False,,
-CVE-2025-25181,2025-03-05,CWE,NIST,False,,1,True,False,,CWE-89
-CVE-2025-25181,2025-03-05,CWE,cve@mitre.org,True,1.0,1,False,False,CWE-89,CWE-89
-CVE-2025-25181,2025-05-04,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2025-25181,2025-03-05,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,0.0,0,False,False,False,False,,
+CVE-2025-25181,2025-03-05,CVSS V3.1,NIST,False,,1,True,False,False,False,,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-25181,2025-03-05,CVSS V3.1,cve@mitre.org,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N
+CVE-2025-25181,2025-03-05,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,0.0,0,False,False,False,False,,
+CVE-2025-25181,2025-03-05,CWE,NIST,False,,1,True,False,False,False,,CWE-89
+CVE-2025-25181,2025-03-05,CWE,cve@mitre.org,True,1.0,1,False,False,False,False,CWE-89,CWE-89
+CVE-2025-25181,2025-05-04,CPE,NIST,True,1.0,1,False,False,False,False,"OR
           *cpe:2.3:a:advantive:veracore:*:*:*:*:*:*:*:* versions from (excluding) 2025.1.1.3","OR
           *cpe:2.3:a:advantive:veracore:*:*:*:*:*:*:*:* versions from (excluding) 2025.1.1.3"
-CVE-2025-25181,2025-05-04,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,0.0,0,False,False,,
-CVE-2025-25181,2025-05-04,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-25181,2025-05-04,CVSS V3.1,cve@mitre.org,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N
-CVE-2025-25181,2025-05-04,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,0.0,0,False,False,,
-CVE-2025-25181,2025-05-04,CWE,NIST,True,1.0,1,False,False,CWE-89,CWE-89
-CVE-2025-25181,2025-05-04,CWE,cve@mitre.org,True,1.0,1,False,False,CWE-89,CWE-89
-CVE-2025-26633,2025-03-18,CPE,NIST,True,1.0,2,True,False,"OR
+CVE-2025-25181,2025-05-04,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,0.0,0,False,False,False,False,,
+CVE-2025-25181,2025-05-04,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-25181,2025-05-04,CVSS V3.1,cve@mitre.org,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N,AV:N/AC:L/PR:N/UI:N/S:C/C:L/I:N/A:N
+CVE-2025-25181,2025-05-04,CWE,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,0.0,0,False,False,False,False,,
+CVE-2025-25181,2025-05-04,CWE,NIST,True,1.0,1,False,False,False,False,CWE-89,CWE-89
+CVE-2025-25181,2025-05-04,CWE,cve@mitre.org,True,1.0,1,False,False,False,False,CWE-89,CWE-89
+CVE-2025-26633,2025-03-18,CPE,NIST,True,1.0,2,True,False,False,False,"OR
           *cpe:2.3:o:microsoft:windows_server_2008:r2:sp1:*:*:*:*:x64:*
           *cpe:2.3:o:microsoft:windows_server_2012:r2:*:*:*:*:*:*:*
           *cpe:2.3:o:microsoft:windows_server_2016:-:*:*:*:*:*:*:*
@@ -2872,10 +2872,10 @@ OR
           *cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:arm64:* versions from (excluding) 10.0.26100.3403
           *cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:x64:* versions from (excluding) 10.0.26100.3403
           *cpe:2.3:o:microsoft:windows_server_2022:*:*:*:*:*:*:*:* versions from (excluding) 10.0.20348.3270"
-CVE-2025-26633,2025-03-18,CVSS V3.1,secure@microsoft.com,True,1.0,1,False,False,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
-CVE-2025-26633,2025-03-18,CWE,NIST,False,,1,True,False,,NVD-CWE-noinfo
-CVE-2025-26633,2025-03-18,CWE,secure@microsoft.com,True,1.0,1,False,False,CWE-707,CWE-707
-CVE-2025-26633,2025-04-10,CPE,NIST,True,1.0,2,True,False,"OR
+CVE-2025-26633,2025-03-18,CVSS V3.1,secure@microsoft.com,True,1.0,1,False,False,False,False,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
+CVE-2025-26633,2025-03-18,CWE,NIST,False,,1,True,False,False,False,,NVD-CWE-noinfo
+CVE-2025-26633,2025-03-18,CWE,secure@microsoft.com,True,1.0,1,False,False,False,False,CWE-707,CWE-707
+CVE-2025-26633,2025-04-10,CPE,NIST,True,1.0,2,True,False,False,False,"OR
           *cpe:2.3:o:microsoft:windows_server_2008:r2:sp1:*:*:*:*:x64:*
           *cpe:2.3:o:microsoft:windows_server_2012:r2:*:*:*:*:*:*:*
           *cpe:2.3:o:microsoft:windows_server_2016:-:*:*:*:*:*:*:*
@@ -2961,10 +2961,10 @@ OR
           *cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:arm64:* versions from (excluding) 10.0.26100.3403
           *cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:x64:* versions from (excluding) 10.0.26100.3403
           *cpe:2.3:o:microsoft:windows_server_2022:*:*:*:*:*:*:*:* versions from (excluding) 10.0.20348.3270"
-CVE-2025-26633,2025-04-10,CVSS V3.1,secure@microsoft.com,True,1.0,1,False,False,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
-CVE-2025-26633,2025-04-10,CWE,NIST,False,,1,True,False,,NVD-CWE-noinfo
-CVE-2025-26633,2025-04-10,CWE,secure@microsoft.com,True,1.0,1,False,False,CWE-707,CWE-707
-CVE-2025-26633,2025-06-09,CPE,NIST,True,1.0,2,True,False,"OR
+CVE-2025-26633,2025-04-10,CVSS V3.1,secure@microsoft.com,True,1.0,1,False,False,False,False,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
+CVE-2025-26633,2025-04-10,CWE,NIST,False,,1,True,False,False,False,,NVD-CWE-noinfo
+CVE-2025-26633,2025-04-10,CWE,secure@microsoft.com,True,1.0,1,False,False,False,False,CWE-707,CWE-707
+CVE-2025-26633,2025-06-09,CPE,NIST,True,1.0,2,True,False,False,False,"OR
           *cpe:2.3:o:microsoft:windows_server_2008:r2:sp1:*:*:*:*:x64:*
           *cpe:2.3:o:microsoft:windows_server_2012:r2:*:*:*:*:*:*:*
           *cpe:2.3:o:microsoft:windows_server_2016:-:*:*:*:*:*:*:*
@@ -3050,28 +3050,28 @@ OR
           *cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:arm64:* versions from (excluding) 10.0.26100.3403
           *cpe:2.3:o:microsoft:windows_11_24h2:*:*:*:*:*:*:x64:* versions from (excluding) 10.0.26100.3403
           *cpe:2.3:o:microsoft:windows_server_2022:*:*:*:*:*:*:*:* versions from (excluding) 10.0.20348.3270"
-CVE-2025-26633,2025-06-09,CVSS V3.1,secure@microsoft.com,True,1.0,1,False,False,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
-CVE-2025-26633,2025-06-09,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2025-26633,2025-06-09,CWE,secure@microsoft.com,True,1.0,1,False,False,CWE-707,CWE-707
-CVE-2025-26994,2025-03-10,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2025-26633,2025-06-09,CVSS V3.1,secure@microsoft.com,True,1.0,1,False,False,False,False,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H,AV:L/AC:H/PR:N/UI:R/S:U/C:H/I:H/A:H
+CVE-2025-26633,2025-06-09,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2025-26633,2025-06-09,CWE,secure@microsoft.com,True,1.0,1,False,False,False,False,CWE-707,CWE-707
+CVE-2025-26994,2025-03-10,CPE,NIST,True,1.0,1,False,False,False,False,"OR
           *cpe:2.3:a:softdiscover:zigaform:*:*:*:*:*:wordpress:*:* versions from (excluding) 7.4.3","OR
           *cpe:2.3:a:softdiscover:zigaform:*:*:*:*:*:wordpress:*:* versions from (excluding) 7.4.3"
-CVE-2025-26994,2025-03-10,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2025-26994,2025-03-10,CVSS V3.1,audit@patchstack.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L
-CVE-2025-26994,2025-03-10,CWE,audit@patchstack.com,True,1.0,1,False,False,CWE-79,CWE-79
-CVE-2025-26994,2025-04-02,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2025-26994,2025-03-10,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2025-26994,2025-03-10,CVSS V3.1,audit@patchstack.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L
+CVE-2025-26994,2025-03-10,CWE,audit@patchstack.com,True,1.0,1,False,False,False,False,CWE-79,CWE-79
+CVE-2025-26994,2025-04-02,CPE,NIST,True,1.0,1,False,False,False,False,"OR
           *cpe:2.3:a:softdiscover:zigaform:*:*:*:*:*:wordpress:*:* versions from (excluding) 7.4.3","OR
           *cpe:2.3:a:softdiscover:zigaform:*:*:*:*:*:wordpress:*:* versions from (excluding) 7.4.3"
-CVE-2025-26994,2025-04-02,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2025-26994,2025-04-02,CVSS V3.1,audit@patchstack.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L
-CVE-2025-26994,2025-04-02,CWE,audit@patchstack.com,True,1.0,1,False,False,CWE-79,CWE-79
-CVE-2025-26994,2025-06-01,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2025-26994,2025-04-02,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2025-26994,2025-04-02,CVSS V3.1,audit@patchstack.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L
+CVE-2025-26994,2025-04-02,CWE,audit@patchstack.com,True,1.0,1,False,False,False,False,CWE-79,CWE-79
+CVE-2025-26994,2025-06-01,CPE,NIST,True,1.0,1,False,False,False,False,"OR
           *cpe:2.3:a:softdiscover:zigaform:*:*:*:*:*:wordpress:*:* versions from (excluding) 7.4.3","OR
           *cpe:2.3:a:softdiscover:zigaform:*:*:*:*:*:wordpress:*:* versions from (excluding) 7.4.3"
-CVE-2025-26994,2025-06-01,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
-CVE-2025-26994,2025-06-01,CVSS V3.1,audit@patchstack.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L
-CVE-2025-26994,2025-06-01,CWE,audit@patchstack.com,True,1.0,1,False,False,CWE-79,CWE-79
-CVE-2025-48633,2025-12-15,CPE,NIST,True,1.0,1,False,False,"
+CVE-2025-26994,2025-06-01,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N
+CVE-2025-26994,2025-06-01,CVSS V3.1,audit@patchstack.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L,AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L
+CVE-2025-26994,2025-06-01,CWE,audit@patchstack.com,True,1.0,1,False,False,False,False,CWE-79,CWE-79
+CVE-2025-48633,2025-12-15,CPE,NIST,True,1.0,1,False,False,False,False,"
 OR
           *cpe:2.3:o:google:android:13.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:14.0:*:*:*:*:*:*:*
@@ -3082,10 +3082,10 @@ OR
           *cpe:2.3:o:google:android:14.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:15.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:16.0:*:*:*:*:*:*:*"
-CVE-2025-48633,2025-12-15,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-48633,2025-12-15,CVSS V3.1,NIST,True,1.0,1,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-48633,2025-12-15,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2025-48633,2026-01-07,CPE,NIST,True,1.0,1,False,False,"
+CVE-2025-48633,2025-12-15,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-48633,2025-12-15,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-48633,2025-12-15,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2025-48633,2026-01-07,CPE,NIST,True,1.0,1,False,False,False,False,"
 OR
           *cpe:2.3:o:google:android:13.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:14.0:*:*:*:*:*:*:*
@@ -3096,10 +3096,10 @@ OR
           *cpe:2.3:o:google:android:14.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:15.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:16.0:*:*:*:*:*:*:*"
-CVE-2025-48633,2026-01-07,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-48633,2026-01-07,CVSS V3.1,NIST,True,1.0,1,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-48633,2026-01-07,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2025-48633,2026-03-08,CPE,NIST,True,1.0,1,False,False,"
+CVE-2025-48633,2026-01-07,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-48633,2026-01-07,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-48633,2026-01-07,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2025-48633,2026-03-08,CPE,NIST,True,1.0,1,False,False,False,False,"
 OR
           *cpe:2.3:o:google:android:13.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:14.0:*:*:*:*:*:*:*
@@ -3110,10 +3110,10 @@ OR
           *cpe:2.3:o:google:android:14.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:15.0:*:*:*:*:*:*:*
           *cpe:2.3:o:google:android:16.0:*:*:*:*:*:*:*"
-CVE-2025-48633,2026-03-08,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-48633,2026-03-08,CVSS V3.1,NIST,True,1.0,1,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
-CVE-2025-48633,2026-03-08,CWE,NIST,True,1.0,1,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
-CVE-2025-58360,2025-12-02,CPE,NIST,True,1.0,2,True,False,"
+CVE-2025-48633,2026-03-08,CVSS V3.1,134c704f-9b21-4f2e-91b3-4a467353bcc0,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-48633,2026-03-08,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N,AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N
+CVE-2025-48633,2026-03-08,CWE,NIST,True,1.0,1,False,False,False,False,NVD-CWE-noinfo,NVD-CWE-noinfo
+CVE-2025-58360,2025-12-02,CPE,NIST,True,1.0,2,True,False,False,False,"
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2","
@@ -3121,12 +3121,12 @@ OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2|OR
      *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 from (excluding) 2.26.2"
-CVE-2025-58360,2025-12-02,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2025-58360,2025-12-02,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2025-58360,2025-12-02,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
-CVE-2025-58360,2025-12-02,CWE,psirt@nvidia.com,False,,1,True,False,,CWE-78
-CVE-2025-58360,2025-12-02,CWE,security-advisories@github.com,True,1.0,1,False,False,CWE-611,CWE-611
-CVE-2025-58360,2025-12-25,CPE,NIST,True,1.0,2,True,False,"
+CVE-2025-58360,2025-12-02,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2025-12-02,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,False,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2025-12-02,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
+CVE-2025-58360,2025-12-02,CWE,psirt@nvidia.com,False,,1,True,False,False,False,,CWE-78
+CVE-2025-58360,2025-12-02,CWE,security-advisories@github.com,True,1.0,1,False,False,False,False,CWE-611,CWE-611
+CVE-2025-58360,2025-12-25,CPE,NIST,True,1.0,2,True,False,False,False,"
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2","
@@ -3134,12 +3134,12 @@ OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2|OR
      *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 from (excluding) 2.26.2"
-CVE-2025-58360,2025-12-25,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2025-58360,2025-12-25,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2025-58360,2025-12-25,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
-CVE-2025-58360,2025-12-25,CWE,psirt@nvidia.com,False,,1,True,False,,CWE-78
-CVE-2025-58360,2025-12-25,CWE,security-advisories@github.com,True,1.0,1,False,False,CWE-611,CWE-611
-CVE-2025-58360,2026-02-23,CPE,NIST,True,1.0,2,True,False,"
+CVE-2025-58360,2025-12-25,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2025-12-25,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,False,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2025-12-25,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
+CVE-2025-58360,2025-12-25,CWE,psirt@nvidia.com,False,,1,True,False,False,False,,CWE-78
+CVE-2025-58360,2025-12-25,CWE,security-advisories@github.com,True,1.0,1,False,False,False,False,CWE-611,CWE-611
+CVE-2025-58360,2026-02-23,CPE,NIST,True,1.0,2,True,False,False,False,"
 OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2","
@@ -3147,35 +3147,35 @@ OR
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions up to (excluding) 2.25.6
           *cpe:2.3:a:geoserver:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 up to (excluding) 2.26.2|OR
      *cpe:2.3:a:osgeo:geoserver:*:*:*:*:*:*:*:* versions from (including) 2.26.0 from (excluding) 2.26.2"
-CVE-2025-58360,2026-02-23,CVSS V3.1,NIST,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2025-58360,2026-02-23,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
-CVE-2025-58360,2026-02-23,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
-CVE-2025-58360,2026-02-23,CWE,psirt@nvidia.com,False,,1,True,False,,CWE-78
-CVE-2025-58360,2026-02-23,CWE,security-advisories@github.com,True,1.0,1,False,False,CWE-611,CWE-611
-CVE-2025-6478,2025-06-29,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2025-58360,2026-02-23,CVSS V3.1,NIST,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2026-02-23,CVSS V3.1,psirt@nvidia.com,False,,1,True,False,False,False,,AV:P/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H
+CVE-2025-58360,2026-02-23,CVSS V3.1,security-advisories@github.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L,AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:L
+CVE-2025-58360,2026-02-23,CWE,psirt@nvidia.com,False,,1,True,False,False,False,,CWE-78
+CVE-2025-58360,2026-02-23,CWE,security-advisories@github.com,True,1.0,1,False,False,False,False,CWE-611,CWE-611
+CVE-2025-6478,2025-06-29,CPE,NIST,True,1.0,1,False,False,False,False,"OR
           *cpe:2.3:a:codeastro:expense_management_system:1.0:*:*:*:*:*:*:*","OR
           *cpe:2.3:a:codeastro:expense_management_system:1.0:*:*:*:*:*:*:*"
-CVE-2025-6478,2025-06-29,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
-CVE-2025-6478,2025-06-29,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N
-CVE-2025-6478,2025-06-29,CVSS V4.0 Score,NIST,False,,1,True,False,,1.3
-CVE-2025-6478,2025-06-29,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
-CVE-2025-6478,2025-06-29,CWE,NIST,True,1.0,1,False,False,CWE-352,CWE-352
-CVE-2025-6478,2025-06-29,CWE,cna@vuldb.com,True,2.0,2,False,False,CWE-352|CWE-862,CWE-352|CWE-862
-CVE-2025-6478,2025-07-22,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2025-6478,2025-06-29,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
+CVE-2025-6478,2025-06-29,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N
+CVE-2025-6478,2025-06-29,CVSS V4.0 Score,NIST,False,,1,True,False,False,False,,1.3
+CVE-2025-6478,2025-06-29,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,False,False,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
+CVE-2025-6478,2025-06-29,CWE,NIST,True,1.0,1,False,False,False,False,CWE-352,CWE-352
+CVE-2025-6478,2025-06-29,CWE,cna@vuldb.com,True,2.0,2,False,False,False,False,CWE-352|CWE-862,CWE-352|CWE-862
+CVE-2025-6478,2025-07-22,CPE,NIST,True,1.0,1,False,False,False,False,"OR
           *cpe:2.3:a:codeastro:expense_management_system:1.0:*:*:*:*:*:*:*","OR
           *cpe:2.3:a:codeastro:expense_management_system:1.0:*:*:*:*:*:*:*"
-CVE-2025-6478,2025-07-22,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
-CVE-2025-6478,2025-07-22,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N
-CVE-2025-6478,2025-07-22,CVSS V4.0 Score,NIST,False,,1,True,False,,1.3
-CVE-2025-6478,2025-07-22,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
-CVE-2025-6478,2025-07-22,CWE,NIST,True,1.0,1,False,False,CWE-352,CWE-352
-CVE-2025-6478,2025-07-22,CWE,cna@vuldb.com,True,2.0,2,False,False,CWE-352|CWE-862,CWE-352|CWE-862
-CVE-2025-6478,2025-09-20,CPE,NIST,True,1.0,1,False,False,"OR
+CVE-2025-6478,2025-07-22,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
+CVE-2025-6478,2025-07-22,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N
+CVE-2025-6478,2025-07-22,CVSS V4.0 Score,NIST,False,,1,True,False,False,False,,1.3
+CVE-2025-6478,2025-07-22,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,False,False,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
+CVE-2025-6478,2025-07-22,CWE,NIST,True,1.0,1,False,False,False,False,CWE-352,CWE-352
+CVE-2025-6478,2025-07-22,CWE,cna@vuldb.com,True,2.0,2,False,False,False,False,CWE-352|CWE-862,CWE-352|CWE-862
+CVE-2025-6478,2025-09-20,CPE,NIST,True,1.0,1,False,False,False,False,"OR
           *cpe:2.3:a:codeastro:expense_management_system:1.0:*:*:*:*:*:*:*","OR
           *cpe:2.3:a:codeastro:expense_management_system:1.0:*:*:*:*:*:*:*"
-CVE-2025-6478,2025-09-20,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
-CVE-2025-6478,2025-09-20,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N
-CVE-2025-6478,2025-09-20,CVSS V4.0 Score,NIST,False,,1,True,False,,1.3
-CVE-2025-6478,2025-09-20,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
-CVE-2025-6478,2025-09-20,CWE,NIST,True,1.0,1,False,False,CWE-352,CWE-352
-CVE-2025-6478,2025-09-20,CWE,cna@vuldb.com,True,2.0,2,False,False,CWE-352|CWE-862,CWE-352|CWE-862
+CVE-2025-6478,2025-09-20,CVSS V2,cna@vuldb.com,True,1.0,1,False,False,False,False,(AV:N/AC:L/Au:N/C:N/I:P/A:N),(AV:N/AC:L/Au:N/C:N/I:P/A:N)
+CVE-2025-6478,2025-09-20,CVSS V3.1,cna@vuldb.com,True,1.0,1,False,False,False,False,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N,AV:N/AC:L/PR:N/UI:R/S:U/C:N/I:L/A:N
+CVE-2025-6478,2025-09-20,CVSS V4.0 Score,NIST,False,,1,True,False,False,False,,1.3
+CVE-2025-6478,2025-09-20,CVSS V4.0,cna@vuldb.com,True,1.0,1,False,False,False,False,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X,AV:N/AC:L/AT:N/PR:N/UI:P/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N/E:U/CR:X/IR:X/AR:X/MAV:X/MAC:X/MAT:X/MPR:X/MUI:X/MVC:X/MVI:X/MVA:X/MSC:X/MSI:X/MSA:X/S:X/AU:X/R:X/V:X/RE:X/U:X
+CVE-2025-6478,2025-09-20,CWE,NIST,True,1.0,1,False,False,False,False,CWE-352,CWE-352
+CVE-2025-6478,2025-09-20,CWE,cna@vuldb.com,True,2.0,2,False,False,False,False,CWE-352|CWE-862,CWE-352|CWE-862

@@ -55,10 +55,21 @@ def main():
             for f, s in keys:
                 ke = [e for e in ev if e["field"] == f and e["src"] == s]
                 a, amb_a = replay(ke, T); t, amb_t = replay(ke)
-                rows.append(dict(cve=c, obs_date=od, field=f, src=s, known=a is not None,
-                                 n_asof=None if a is None else len(a), n_today=len(t),
-                                 differs=(a != t), ambiguous=amb_a or amb_t,
-                                 asof="|".join(sorted(a)) if a else "", today="|".join(sorted(t))))
+                rows.append(dict(
+                    cve=c,
+                    obs_date=od,
+                    field=f,
+                    src=s,
+                    known=a is not None,
+                    n_asof=None if a is None else len(a),
+                    n_today=len(t),
+                    differs=(a != t),
+                    ambiguous_asof=amb_a,
+                    ambiguous_today=amb_t,
+                    ambiguous=amb_a or amb_t,
+                    asof="|".join(sorted(a)) if a else "",
+                    today="|".join(sorted(t))
+                ))
     out = pd.DataFrame(rows)
     TAB.mkdir(parents=True, exist_ok=True)
     out.to_csv(TAB / "L0_03_s2_asof.csv", index=False)

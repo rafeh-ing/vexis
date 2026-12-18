@@ -1,0 +1,5 @@
+Signal,Evidence,Assessment,Design implication
+EPSS,"1,796 daily files; two isolated gaps",PARTIAL,Preserve model versions and historical publication timing
+CISA KEV,Historical replay and dateAdded analysis,PARTIAL,Distinguish historical observations from current catalogue state
+NVD / CVE List V5,As-of reconstruction and source comparison,PARTIAL,Use historical records rather than today's CVE metadata for past evaluations
+PoC / Exploit sources,6 of 20 sampled CVEs had an entry,PARTIAL,Treat public exploit evidence as a separate contextual signal
