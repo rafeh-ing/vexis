@@ -94,3 +94,79 @@ def test_features_from_the_future_are_rejected():
     times = [dt.datetime(2025, 3, 1, tzinfo=UTC), dt.datetime(2025, 4, 5, tzinfo=UTC)]
     with pytest.raises(ValueError):
         L.require_known_by(T, times)
+@pytest.mark.parametrize(
+    ("delay", "expected"),
+    [
+        (0, dt.datetime(2025, 4, 2, tzinfo=UTC)),
+        (1, dt.datetime(2025, 4, 3, tzinfo=UTC)),
+        (2, dt.datetime(2025, 4, 4, tzinfo=UTC)),
+    ],
+)
+def test_observation_cutoff_at_delay(delay, expected):
+    assert L.observation_cutoff(D(2025, 4, 1), delay) == expected
+
+
+def test_baseline_delayed_functions_match_existing_rules():
+    d = D(2025, 4, 1)
+    added = {
+        "OLD": D(2025, 3, 31),
+        "TODAY": D(2025, 4, 1),
+        "NEXT": D(2025, 4, 2),
+    }
+
+    assert L.observation_cutoff(d, 0) == L.cutoff(d)
+    assert L.label_at_delay(D(2025, 4, 2), d, 30, 0) == L.label(
+        D(2025, 4, 2), d, 30
+    )
+    assert L.kev_members_tier_b_at_delay(added, d, 0) == (
+        L.kev_members_tier_b(added, d)
+    )
+    assert L.horizon_valid_at_delay(d, 30, 0) == L.horizon_valid(d, 30)
+
+
+def test_delayed_label_window_moves_forward():
+    d = D(2025, 4, 1)
+
+    assert L.label_at_delay(D(2025, 4, 2), d, 30, 0) == 1
+    assert L.label_at_delay(D(2025, 4, 2), d, 30, 1) == 0
+
+    assert L.label_at_delay(D(2025, 4, 3), d, 30, 1) == 1
+    assert L.label_at_delay(D(2025, 5, 2), d, 30, 1) == 1
+    assert L.label_at_delay(D(2025, 5, 3), d, 30, 1) == 0
+
+    assert L.label_at_delay(D(2025, 4, 4), d, 30, 2) == 1
+    assert L.label_at_delay(D(2025, 4, 4), d, 30, 2) == 1
+    assert L.label_at_delay(D(2025, 5, 3), d, 30, 2) == 1
+    assert L.label_at_delay(D(2025, 5, 4), d, 30, 2) == 0
+
+
+
+def test_delayed_population_uses_delayed_kev_cutoff():
+    d = D(2025, 4, 1)
+    added = {
+        "OLD": D(2025, 4, 1),
+        "D1": D(2025, 4, 2),
+        "D2": D(2025, 4, 3),
+        "FUTURE": D(2025, 4, 4),
+    }
+
+    assert L.kev_members_tier_b_at_delay(added, d, 0) == {"OLD"}
+    assert L.kev_members_tier_b_at_delay(added, d, 1) == {"OLD", "D1"}
+    assert L.kev_members_tier_b_at_delay(added, d, 2) == {
+        "OLD", "D1", "D2"
+    }
+
+
+def test_delayed_censoring():
+    censor = D(2025, 5, 31)
+    d = D(2025, 5, 1)
+
+    assert L.horizon_valid_at_delay(d, 30, 0, censor)
+    assert not L.horizon_valid_at_delay(d, 30, 1, censor)
+    assert not L.horizon_valid_at_delay(d, 30, 2, censor)
+
+
+@pytest.mark.parametrize("delay", [-1, 1.5, "1", True])
+def test_invalid_delay_rejected(delay):
+    with pytest.raises((TypeError, ValueError)):
+        L.observation_cutoff(D(2025, 4, 1), delay)

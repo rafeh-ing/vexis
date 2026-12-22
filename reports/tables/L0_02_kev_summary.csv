@@ -3,7 +3,9 @@ Current catalogue entries,1814
 Historical commits examined,354
 Corrupt commits skipped,1
 Entries first observed in history,565
-Entries observed within 1 day,556
-Entries with negative first-seen lag,4
+Entries observed within 1 day (initial dateAdded),556
+Entries with negative first-seen lag (initial dateAdded),4
+Entries observed within 1 day (corrected dateAdded),556
+Entries with negative lag (corrected dateAdded),0
 Entries removed from final catalogue,3
 Entries with dateAdded corrections,4

@@ -81,3 +81,63 @@ def require_known_by(T, knowledge_times):
     late = [t for t in knowledge_times if t > T]
     if late:
         raise ValueError(f"{len(late)} input(s) known after the cut-off {T}: first {min(late)}")
+def _delay_days(delay_days):
+    """Validate the number of full days by which EPSS availability is delayed."""
+    if isinstance(delay_days, bool) or not isinstance(delay_days, int):
+        raise TypeError("delay_days must be a non-negative integer")
+    if delay_days < 0:
+        raise ValueError("delay_days must be non-negative")
+    return delay_days
+
+
+def observation_cutoff(d, delay_days=0):
+    """
+    Actual UTC observation time for an EPSS file dated d.
+
+    delay_days=0: d+1 00:00 UTC (baseline)
+    delay_days=1: d+2 00:00 UTC
+    delay_days=2: d+3 00:00 UTC
+    """
+    delay = _delay_days(delay_days)
+    return cutoff(d) + dt.timedelta(days=delay)
+
+
+def label_at_delay(date_added, d, H, delay_days=0):
+    """
+    Label relative to the delayed observation date.
+
+    For delay k, the inclusive target window is:
+        [d+1+k, d+H+k]
+
+    This is a delayed-prediction target, not the original D-006 target.
+    """
+    delay = _delay_days(delay_days)
+    start = d + ONE + dt.timedelta(days=delay)
+    end = d + _horizon(H) + dt.timedelta(days=delay)
+    return int(start <= date_added <= end)
+
+
+def kev_members_tier_b_at_delay(date_added_by_cve, d, delay_days=0):
+    """
+    Tier B approximation of KEV membership at the delayed cutoff.
+
+    At (d+1+k) 00:00 UTC, entries with dateAdded <= d+k
+    are treated as already known.
+    """
+    delay = _delay_days(delay_days)
+    known_through = d + dt.timedelta(days=delay)
+    return {
+        cve
+        for cve, date_added in date_added_by_cve.items()
+        if date_added <= known_through
+    }
+
+
+def horizon_valid_at_delay(d, H, delay_days=0, censor=CENSOR_KEV):
+    """
+    A delayed observation is usable only if its entire target
+    window ends on or before the KEV censoring date.
+    """
+    delay = _delay_days(delay_days)
+    end = d + _horizon(H) + dt.timedelta(days=delay)
+    return end <= censor
